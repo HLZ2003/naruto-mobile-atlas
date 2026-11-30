@@ -1,0 +1,44 @@
+name: Import verified Naruto atlas
+on:
+  push:
+    branches: [import-atlas]
+    paths: ['.github/workflows/import-atlas.yml']
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.repository == 'HLZ2003/naruto-mobile-atlas' && github.actor == 'HLZ2003'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: payload
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: site
+          ref: main
+      - name: Verify archives and restore website files
+        working-directory: payload
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo 'b4bfa50b9487a017127bde045ccd9713b9a87c77378381f6a1aceb642f0e096a  SHA256SUMS' | sha256sum -c -
+          sha256sum -c SHA256SUMS
+          test "$(git -C ../site rev-parse HEAD)" = 77ec012757e263879e2a929b71b46d13e2da55bf
+          for archive in atlas-{01..12}.zip; do
+            python -m zipfile -e "$archive" ../site
+          done
+      - name: Publish the verified tree to main
+        working-directory: site
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add --all
+          test "$(git write-tree)" = 57d0f0dbafc63f72c610ce52106ca1d55d61618d
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m '发布火影忍者手游 · 忍者与奥义'
+          git push origin HEAD:main
