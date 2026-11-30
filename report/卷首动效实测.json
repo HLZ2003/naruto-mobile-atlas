@@ -1,0 +1,144 @@
+{
+  "checkedAt": "2026-11-30T09:18:24.836310+08:00",
+  "entry": "../index.html",
+  "browser": "Windows Microsoft Edge 158.0.4370.45",
+  "rendering": "Microsoft Edge headless, native Windows binary",
+  "desktopOpening": {
+    "samples": 61,
+    "brushVisibleSamples": 11,
+    "peakBrushOpacity": 0.854768,
+    "firstBrushMs": 1441,
+    "lastBrushMs": 1751,
+    "distinctFigureMasks": 19,
+    "cardAnimationSamples": 24,
+    "distinctCardMasks": 2
+  },
+  "openingId": "90312",
+  "landingTitle": "漩涡鸣人",
+  "manualForward": {
+    "samples": 41,
+    "brushVisibleSamples": 12,
+    "peakBrushOpacity": 0.917116,
+    "firstBrushMs": 4152,
+    "lastBrushMs": 4508,
+    "distinctFigureMasks": 19,
+    "cardAnimationSamples": 0,
+    "distinctCardMasks": 0
+  },
+  "rapidSwitch": {
+    "name": "宇智波鼬",
+    "subject": "90543",
+    "selectedDot": "宇智波鼬「晓·朱」",
+    "images": 1,
+    "stalePlateCount": 0,
+    "brushAtRest": "0"
+  },
+  "parallax": {
+    "near": "6.1px 1.1px",
+    "far": "-3.599px -0.462px"
+  },
+  "scrollSeparation": {
+    "scrollY": 250,
+    "near": "0px 9.5px",
+    "far": "0px -3.99px"
+  },
+  "hover": {
+    "image": "matrix(1.065, 0, 0, 1.065, 0, -2)",
+    "pressLine": "matrix(1, 0, 0, 1, 0, 0)"
+  },
+  "keyboardFocus": {
+    "visible": true,
+    "pressLine": "matrix(1, 0, 0, 1, 0, 0)"
+  },
+  "wallScroll": {
+    "samples": 31,
+    "brushVisibleSamples": 0,
+    "peakBrushOpacity": 0,
+    "firstBrushMs": null,
+    "lastBrushMs": null,
+    "distinctFigureMasks": 0,
+    "cardAnimationSamples": 19,
+    "distinctCardMasks": 18
+  },
+  "pageErrors": [],
+  "mobileOpening": {
+    "samples": 53,
+    "brushVisibleSamples": 14,
+    "peakBrushOpacity": 0.424882,
+    "firstBrushMs": 1023,
+    "lastBrushMs": 1428,
+    "distinctFigureMasks": 19,
+    "cardAnimationSamples": 21,
+    "distinctCardMasks": 3
+  },
+  "touchNext": {
+    "samples": 32,
+    "brushVisibleSamples": 11,
+    "peakBrushOpacity": 0.839421,
+    "firstBrushMs": 2324,
+    "lastBrushMs": 2650,
+    "distinctFigureMasks": 19,
+    "cardAnimationSamples": 0,
+    "distinctCardMasks": 0
+  },
+  "mobileWidth": {
+    "width": 390,
+    "scrollWidth": 390
+  },
+  "mobileSwipe": {
+    "afterHorizontal": "90312",
+    "afterVertical": "90312",
+    "scrollAfterVertical": 125
+  },
+  "reduced": {
+    "samples": 29,
+    "brushVisibleSamples": 0,
+    "peakBrushOpacity": 0,
+    "firstBrushMs": null,
+    "lastBrushMs": null,
+    "distinctFigureMasks": 0,
+    "cardAnimationSamples": 0,
+    "distinctCardMasks": 0
+  },
+  "coldOffline": {
+    "id": "90312",
+    "image": "media/cg/frames/90312-BV1FT411t71y.jpg",
+    "width": 640,
+    "source": "https://www.bilibili.com/video/BV1FT411t71y/?p=1",
+    "afterSwipe": "90097"
+  },
+  "controlBounds320": {
+    "heroOpen": {
+      "within": true,
+      "clickable": true,
+      "bottom": -76
+    },
+    "heroListen": {
+      "within": true,
+      "clickable": true,
+      "bottom": -40
+    },
+    "featNext": {
+      "within": true,
+      "clickable": true,
+      "bottom": -13
+    }
+  },
+  "controlBounds390": {
+    "heroOpen": {
+      "within": true,
+      "clickable": true,
+      "bottom": -55
+    },
+    "heroListen": {
+      "within": true,
+      "clickable": true,
+      "bottom": -17
+    },
+    "featNext": {
+      "within": true,
+      "clickable": true,
+      "bottom": -13
+    }
+  }
+}

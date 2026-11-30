@@ -1,0 +1,393 @@
+{
+  "90084": {
+    "原片": "https://www.bilibili.com/video/BV1ni4y1973b/?p=1",
+    "文件": {
+      "media/cg/90084-BV1ni4y1973b.mp4": {
+        "bytes": 2594076,
+        "sha256": "25c0e3b0bc3824151dbafb0d8698ff8992aa4f0e854f0e8d0314c68be25c54a1",
+        "完整解码": true
+      },
+      "media/cg/90084-BV1ni4y1973b.m4a": {
+        "bytes": 563964,
+        "sha256": "a3c632407107792957108f4918593a7fa28ade3d1ba00d3f12d480d6e2072366",
+        "完整解码": true
+      },
+      "media/cg/90084-BV1ni4y1973b-伴奏分离版.m4a": {
+        "bytes": 1629917,
+        "sha256": "f590acc89988fbe5c766584f4156deedf9274989d93ef49660cc3c7df83154c7",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 67.093016,
+      "advanced": 0.106694,
+      "decoded": 9905,
+      "filename": "90084-BV1ni4y1973b-伴奏分离版.m4a"
+    }
+  },
+  "90097": {
+    "原片": "https://www.bilibili.com/video/BV1Qq4y1s7TB/?p=1",
+    "文件": {
+      "media/cg/90097-BV1Qq4y1s7TB.mp4": {
+        "bytes": 1099538,
+        "sha256": "9e8be31d5274b7c380f9324f50b8dc542cbacf7c8a57d9d32c20cb450ee53c80",
+        "完整解码": true
+      },
+      "media/cg/90097-BV1Qq4y1s7TB.m4a": {
+        "bytes": 174405,
+        "sha256": "01f82cd8bdfc0daea01639afbe542c6596e4dce6f7b1fa2cca45fad0832b2f41",
+        "完整解码": true
+      },
+      "media/cg/90097-BV1Qq4y1s7TB-伴奏分离版.m4a": {
+        "bytes": 499601,
+        "sha256": "8f067ce4202d0bdace0d269f0cde723606f5bd303db3da69bf14f0c0c9159831",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 20.586349,
+      "advanced": 0.114434,
+      "decoded": 9311,
+      "filename": "90097-BV1Qq4y1s7TB-伴奏分离版.m4a"
+    }
+  },
+  "90106": {
+    "原片": "https://www.bilibili.com/video/BV1qZ4y1F76Q/?p=1",
+    "文件": {
+      "media/cg/90106-BV1qZ4y1F76Q.mp4": {
+        "bytes": 1624738,
+        "sha256": "e4c11894ec626c9e1c824ef33c70194929e0d687416f23e44eb30c2d485e9482",
+        "完整解码": true
+      },
+      "media/cg/90106-BV1qZ4y1F76Q.m4a": {
+        "bytes": 277628,
+        "sha256": "86bfa7ca867219c3dff49c7d47c307102086888879981e929e295bd385483fbd",
+        "完整解码": true
+      },
+      "media/cg/90106-BV1qZ4y1F76Q-伴奏分离版.m4a": {
+        "bytes": 807145,
+        "sha256": "ba77463b878030dfa01e898fdfb4589fbdf6463b4728572821f0462aa55dd7a7",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 33.088209,
+      "advanced": 0.109934,
+      "decoded": 10448,
+      "filename": "90106-BV1qZ4y1F76Q-伴奏分离版.m4a"
+    }
+  },
+  "90181": {
+    "原片": "https://www.bilibili.com/video/BV1BS4y1S7dB/?p=1",
+    "文件": {
+      "media/cg/90181-BV1BS4y1S7dB.mp4": {
+        "bytes": 1590574,
+        "sha256": "fd45a9734702dc8f80fad8f98c62e7470a7ae8c0ed1fac95dc7c92eafdad2ce0",
+        "完整解码": true
+      },
+      "media/cg/90181-BV1BS4y1S7dB.m4a": {
+        "bytes": 267147,
+        "sha256": "6e5b715a9f443c57e86e6d0ec36884ab58bfb11525b08f8f63801296621cb85e",
+        "完整解码": true
+      },
+      "media/cg/90181-BV1BS4y1S7dB-伴奏分离版.m4a": {
+        "bytes": 769971,
+        "sha256": "22908a1036d2e746364a3cf1f7ce4fec6e9c73bd55026975bd79675ceb26496e",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 31.658345,
+      "advanced": 0.11641,
+      "decoded": 9200,
+      "filename": "90181-BV1BS4y1S7dB-伴奏分离版.m4a"
+    }
+  },
+  "90245": {
+    "原片": "https://www.bilibili.com/video/BV153411D7uo/?p=1",
+    "文件": {
+      "media/cg/90245-BV153411D7uo.mp4": {
+        "bytes": 2825904,
+        "sha256": "3f8f98040fa88a9660ebe8647b16094fbd4a4686e553d9caa8d2da409f0ea1b9",
+        "完整解码": true
+      },
+      "media/cg/90245-BV153411D7uo.m4a": {
+        "bytes": 370892,
+        "sha256": "567e0610c85137282965357b2f653d222963f9ac752b0780286c95d3baab157c",
+        "完整解码": true
+      },
+      "media/cg/90245-BV153411D7uo-伴奏分离版.m4a": {
+        "bytes": 1093775,
+        "sha256": "7a1f7ab6c5d65e42b9f39834c691528ea99e536ad6b2922ded0b2860b683b8df",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 45.077007,
+      "advanced": 0.115551,
+      "decoded": 9389,
+      "filename": "90245-BV153411D7uo-伴奏分离版.m4a"
+    }
+  },
+  "90248": {
+    "原片": "https://www.bilibili.com/video/BV1KP4y147VA/?p=1",
+    "文件": {
+      "media/cg/90248-BV1KP4y147VA.mp4": {
+        "bytes": 952563,
+        "sha256": "228ed7deeac49c987ff475d7fef73ae2e43d2c799b05830487ffa02d4ffaa592",
+        "完整解码": true
+      },
+      "media/cg/90248-BV1KP4y147VA.m4a": {
+        "bytes": 149757,
+        "sha256": "24effe74cfaec495f20603e49cc229dea9064e6625ddcd004a09bb5bfbe88d04",
+        "完整解码": true
+      },
+      "media/cg/90248-BV1KP4y147VA-伴奏分离版.m4a": {
+        "bytes": 430673,
+        "sha256": "dd988155ff5029550d24410c82040e9ae3d1bfbe29dea0fd0e3d98f8bc5e1d24",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 17.716599,
+      "advanced": 0.115202,
+      "decoded": 9350,
+      "filename": "90248-BV1KP4y147VA-伴奏分离版.m4a"
+    }
+  },
+  "90270": {
+    "原片": "https://www.bilibili.com/video/BV1N34y1j7h7/?p=1",
+    "文件": {
+      "media/cg/90270-BV1N34y1j7h7.mp4": {
+        "bytes": 1121002,
+        "sha256": "02847540496a9733eb3ebaa0018ec5cb10dfa6528fabbd89d3591ad10f64e1f4",
+        "完整解码": true
+      },
+      "media/cg/90270-BV1N34y1j7h7.m4a": {
+        "bytes": 215025,
+        "sha256": "d5f29e82d77b75d88354eb2d5ee834082ae18fb4cd5eade3806dad97be157333",
+        "完整解码": true
+      },
+      "media/cg/90270-BV1N34y1j7h7-伴奏分离版.m4a": {
+        "bytes": 621065,
+        "sha256": "508b531948e58707a6426a6608740069d60943673f9d5ec285eb5b75d84be615",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 25.557007,
+      "advanced": 0.119037,
+      "decoded": 10491,
+      "filename": "90270-BV1N34y1j7h7-伴奏分离版.m4a"
+    }
+  },
+  "90312": {
+    "原片": "https://www.bilibili.com/video/BV1FT411t71y/?p=1",
+    "文件": {
+      "media/cg/90312-BV1FT411t71y.mp4": {
+        "bytes": 1939196,
+        "sha256": "836272bb2be485bcc6d788cca2ed3e29db4642aa90c7c0212e924e7bde536544",
+        "完整解码": true
+      },
+      "media/cg/90312-BV1FT411t71y.m4a": {
+        "bytes": 272163,
+        "sha256": "5a3855fbbfc8ad07185f4caa0beeed07d97bceb424ddcbdd763f5df3e903d996",
+        "完整解码": true
+      },
+      "media/cg/90312-BV1FT411t71y-伴奏分离版.m4a": {
+        "bytes": 806550,
+        "sha256": "db12a755750c759a6691d40a547afa5181d348378b34d6def2c630389c707d59",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 33.002336,
+      "advanced": 0.111472,
+      "decoded": 10206,
+      "filename": "90312-BV1FT411t71y-伴奏分离版.m4a"
+    },
+    "至自然结束秒数": 33.002336
+  },
+  "90313": {
+    "原片": "https://www.bilibili.com/video/BV19c411r7gL/?p=1",
+    "文件": {
+      "media/cg/90313-BV19c411r7gL.mp4": {
+        "bytes": 3293963,
+        "sha256": "65e349c1ce7b52148c19ee61d65d20891cad30fc401ae9492a6440401543f830",
+        "完整解码": true
+      },
+      "media/cg/90313-BV19c411r7gL.m4a": {
+        "bytes": 353095,
+        "sha256": "28a703d92868f387eba6237e7067b071ffbee3e6afa530712a76fcdbc16cf1ec",
+        "完整解码": true
+      },
+      "media/cg/90313-BV19c411r7gL-伴奏分离版.m4a": {
+        "bytes": 1602429,
+        "sha256": "760724d430f35a29a60036e70ff488cc82bb139991cbf97d94d3686e56604448",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 65.834014,
+      "advanced": 0.109541,
+      "decoded": 9546,
+      "filename": "90313-BV19c411r7gL-伴奏分离版.m4a"
+    }
+  },
+  "90321": {
+    "原片": "https://www.bilibili.com/video/BV17t4y1H7fK/?p=1",
+    "文件": {
+      "media/cg/90321-BV17t4y1H7fK.mp4": {
+        "bytes": 743034,
+        "sha256": "06f6195cda24bf690c54c1bf7242f7ae8ea69ebea49f469a6085f4640320dd64",
+        "完整解码": true
+      },
+      "media/cg/90321-BV17t4y1H7fK.m4a": {
+        "bytes": 153888,
+        "sha256": "63ce281bde7e2a2349d6ec744611471730630e435380f5c99811a3cb82e4d93c",
+        "完整解码": true
+      },
+      "media/cg/90321-BV17t4y1H7fK-伴奏分离版.m4a": {
+        "bytes": 443321,
+        "sha256": "b816e09b8cb265620605cddde7d9a9cddf97afdfa9501cc1de5833036421517c",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 18.26102,
+      "advanced": 0.116145,
+      "decoded": 9358,
+      "filename": "90321-BV17t4y1H7fK-伴奏分离版.m4a"
+    }
+  },
+  "90326": {
+    "原片": "https://www.bilibili.com/video/BV1Xg4y1n76P/?p=1",
+    "文件": {
+      "media/cg/90326-BV1Xg4y1n76P.mp4": {
+        "bytes": 899269,
+        "sha256": "58bbcaf29b4c485a8f9de5c92f06f8ce453d80643760f2aa96c83cf7a080f3f2",
+        "完整解码": true
+      },
+      "media/cg/90326-BV1Xg4y1n76P.m4a": {
+        "bytes": 95842,
+        "sha256": "4b4613b8dd3693ea7539857d1215d384244ea58b65c3a35381afb023ee9e9326",
+        "完整解码": true
+      },
+      "media/cg/90326-BV1Xg4y1n76P-伴奏分离版.m4a": {
+        "bytes": 429032,
+        "sha256": "73b7c821c2f7f0fd243dcc521e2a43d1fcd16cf18442d3f779b44cd3956231cf",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 17.663333,
+      "advanced": 0.113886,
+      "decoded": 10168,
+      "filename": "90326-BV1Xg4y1n76P-伴奏分离版.m4a"
+    }
+  },
+  "90421": {
+    "原片": "https://www.bilibili.com/video/BV1tS411c7o7/?p=1",
+    "文件": {
+      "media/cg/90421-BV1tS411c7o7.mp4": {
+        "bytes": 3582852,
+        "sha256": "eb122e94bb4d35e117abacc4afc35ab6fbfbf252f7eb8005321cb84eb0169ba9",
+        "完整解码": true
+      },
+      "media/cg/90421-BV1tS411c7o7.m4a": {
+        "bytes": 296049,
+        "sha256": "6d1331d1121906690f9d06e61c07d27f4ea961f6279d1a1dc2a08ab2b1494840",
+        "完整解码": true
+      },
+      "media/cg/90421-BV1tS411c7o7-伴奏分离版.m4a": {
+        "bytes": 1516454,
+        "sha256": "c8f2b53c28fb30f7fd49d8b561e2bd9e76c211f815f22d7d195ca212d8d71693",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 62.505986,
+      "advanced": 0.111405,
+      "decoded": 9718,
+      "filename": "90421-BV1tS411c7o7-伴奏分离版.m4a"
+    }
+  },
+  "90424": {
+    "原片": "https://www.bilibili.com/video/BV131421C7R6/?p=1",
+    "文件": {
+      "media/cg/90424-BV131421C7R6.mp4": {
+        "bytes": 7727202,
+        "sha256": "ce2fa32ad7d3349c649c23c8bffba908dd07a939d6fbbc70d6cc721910043706",
+        "完整解码": true
+      },
+      "media/cg/90424-BV131421C7R6.m4a": {
+        "bytes": 820491,
+        "sha256": "3c47baadf9deb27d6a268349e6f4f9a306599546f39d56c6bda2572910c1fd2b",
+        "完整解码": true
+      },
+      "media/cg/90424-BV131421C7R6-伴奏分离版.m4a": {
+        "bytes": 3419636,
+        "sha256": "56b8a3aad60a5860064a08b56936307c52ee6ea6454f07d4dfad1f2bf237f21d",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 140.33,
+      "advanced": 0.115404,
+      "decoded": 10411,
+      "filename": "90424-BV131421C7R6-伴奏分离版.m4a"
+    }
+  },
+  "99050": {
+    "原片": "https://www.bilibili.com/video/BV15w4m1D7Vs/?p=1",
+    "文件": {
+      "media/cg/99050-BV15w4m1D7Vs.mp4": {
+        "bytes": 3703343,
+        "sha256": "3c352ce633a73f6462560ed203aaa5ffc49911eed0c20d581f18aee02e12df2f",
+        "完整解码": true
+      },
+      "media/cg/99050-BV15w4m1D7Vs.m4a": {
+        "bytes": 428652,
+        "sha256": "21ff6336dfd25aabcb0a0d4c75155802ccdec57b2709a94236798e9474178eac",
+        "完整解码": true
+      },
+      "media/cg/99050-BV15w4m1D7Vs-伴奏分离版.m4a": {
+        "bytes": 1789921,
+        "sha256": "38c64e3dee555e79aff296d255567cffefb9a6e822e72170a59588d58879c362",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 73.727347,
+      "advanced": 0.114924,
+      "decoded": 9088,
+      "filename": "99050-BV15w4m1D7Vs-伴奏分离版.m4a"
+    }
+  },
+  "99101": {
+    "原片": "https://www.bilibili.com/video/BV1E1421r7Vd/?p=1",
+    "文件": {
+      "media/cg/99101-BV1E1421r7Vd.mp4": {
+        "bytes": 3711463,
+        "sha256": "9e8f284bf0c425155081be0b7ae7e68149e3c001ca2f2e457c7f39b7688acdd1",
+        "完整解码": true
+      },
+      "media/cg/99101-BV1E1421r7Vd.m4a": {
+        "bytes": 387824,
+        "sha256": "d53830d5515a8ff64b985efec33d4fd3e319790083eb64d17570e9576331d3f3",
+        "完整解码": true
+      },
+      "media/cg/99101-BV1E1421r7Vd-伴奏分离版.m4a": {
+        "bytes": 1640636,
+        "sha256": "f3cf931d95187d028b3a334fc0475b96396c277a139f165dd2fc5efd61f88cc5",
+        "完整解码": true
+      }
+    },
+    "在形态页面断网实播": {
+      "seconds": 67.455351,
+      "advanced": 0.116502,
+      "decoded": 9275,
+      "filename": "99101-BV1E1421r7Vd-伴奏分离版.m4a"
+    }
+  }
+}

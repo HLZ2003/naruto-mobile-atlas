@@ -1,0 +1,3763 @@
+{
+ "date": "2026-11-30",
+ "browser": "Microsoft Edge 158.0.4370.45 / Windows / 未登录",
+ "summary": {
+  "totalForms": 461,
+  "musicForms": 39,
+  "records": 56,
+  "knownNamed": [
+   40,
+   28
+  ],
+  "publishedSingles": [
+   38,
+   26
+  ],
+  "musicVideos": [
+   2,
+   2
+  ],
+  "unnamedOrMixed": [
+   16,
+   16
+  ],
+  "verifiedPlayableAll": [
+   28,
+   25
+  ],
+  "verifiedPlayableNamed": [
+   12,
+   9
+  ],
+  "externalOnly": [
+   28,
+   21
+  ],
+  "highCount": 42,
+  "highMusicForms": 29,
+  "highPlayableForms": 20,
+  "highClickListenNamedForms": 4,
+  "personalRegularBgmVerified": 0
+ },
+ "clickTests": {
+  "BV13BCPY1EK7p1": {
+   "seconds": [
+    2.7,
+    6.31
+   ],
+   "decodedBytes": [
+    16245,
+    36618
+   ],
+   "duration": 321.55,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=113712983711730&bvid=BV13BCPY1EK7&cid=27525516468&p=1&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 323
+  },
+  "BV15zvYBBEQDp2": {
+   "seconds": [
+    0.62,
+    4.22
+   ],
+   "decodedBytes": [
+    8517,
+    38346
+   ],
+   "duration": 323,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=115807552018046&bvid=BV15zvYBBEQD&cid=35076050616&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 323
+  },
+  "BV15zvYBBEQDp3": {
+   "seconds": [
+    1.31,
+    4.98
+   ],
+   "decodedBytes": [
+    14188,
+    44733
+   ],
+   "duration": 168,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=115807552018046&bvid=BV15zvYBBEQD&cid=35076115283&p=3&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 168
+  },
+  "BV17CREYZEX1p2": {
+   "seconds": [
+    5.57,
+    9.19
+   ],
+   "decodedBytes": [
+    37738,
+    60757
+   ],
+   "duration": 122,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=114141557691941&bvid=BV17CREYZEX1&cid=28804909106&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 122
+  },
+  "BV19c411r7gLp2": {
+   "seconds": [
+    6.14,
+    9.76
+   ],
+   "decodedBytes": [
+    54452,
+    84689
+   ],
+   "duration": 276,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=282969384&bvid=BV19c411r7gL&cid=1385942201&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 277
+  },
+  "BV1A6hqzzEBqp2": {
+   "seconds": [
+    4.18,
+    7.79
+   ],
+   "decodedBytes": [
+    38300,
+    68057
+   ],
+   "duration": 263,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=115117152803465&bvid=BV1A6hqzzEBq&cid=32050056044&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 263
+  },
+  "BV1E1421r7Vdp2": {
+   "seconds": [
+    5.44,
+    9.05
+   ],
+   "decodedBytes": [
+    48778,
+    78713
+   ],
+   "duration": 150,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=1555849099&bvid=BV1E1421r7Vd&cid=1601731000&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 151
+  },
+  "BV1FRx76SEB7p2": {
+   "seconds": [
+    6.02,
+    9.65
+   ],
+   "decodedBytes": [
+    53396,
+    83588
+   ],
+   "duration": 447,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=117518526060408&bvid=BV1FRx76SEB7&cid=43208475814&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 447
+  },
+  "BV1GRRSBwEjvp2": {
+   "seconds": [
+    4.98,
+    8.59
+   ],
+   "decodedBytes": [
+    44778,
+    74935
+   ],
+   "duration": 135,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=116542461318409&bvid=BV1GRRSBwEjv&cid=38203165083&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 135
+  },
+  "BV1GRRSBwEjvp3": {
+   "seconds": [
+    3.72,
+    7.34
+   ],
+   "decodedBytes": [
+    34378,
+    64522
+   ],
+   "duration": 154,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=116542461318409&bvid=BV1GRRSBwEjv&cid=38203165105&p=3&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 154
+  },
+  "BV1Hbt66XEwep2": {
+   "seconds": [
+    5.65,
+    9.27
+   ],
+   "decodedBytes": [
+    50438,
+    80631
+   ],
+   "duration": 157,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=117213147175738&bvid=BV1Hbt66XEwe&cid=41654421415&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 157
+  },
+  "BV1Hbt66XEwep3": {
+   "seconds": [
+    4.94,
+    8.8
+   ],
+   "decodedBytes": [
+    44470,
+    76577
+   ],
+   "duration": 140,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=117213147175738&bvid=BV1Hbt66XEwe&cid=41654485543&p=3&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 140
+  },
+  "BV1K94y1Y7Utp2": {
+   "seconds": [
+    6.26,
+    9.87
+   ],
+   "decodedBytes": [
+    46095,
+    72302
+   ],
+   "duration": 91,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=364045794&bvid=BV1K94y1Y7Ut&cid=1282907004&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 91
+  },
+  "BV1K94y1Y7Utp3": {
+   "seconds": [
+    5.81,
+    9.42
+   ],
+   "decodedBytes": [
+    33351,
+    55403
+   ],
+   "duration": 100,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=364045794&bvid=BV1K94y1Y7Ut&cid=1282908248&p=3&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 100
+  },
+  "BV1K94y1Y7Utp4": {
+   "seconds": [
+    5.32,
+    8.98
+   ],
+   "decodedBytes": [
+    30180,
+    52393
+   ],
+   "duration": 97,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=364045794&bvid=BV1K94y1Y7Ut&cid=1283164968&p=4&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 97
+  },
+  "BV1MVSiYyEAup2": {
+   "seconds": [
+    3.06,
+    6.67
+   ],
+   "decodedBytes": [
+    24083,
+    47777
+   ],
+   "duration": 137,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=113395508516836&bvid=BV1MVSiYyEAu&cid=26533366386&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 137
+  },
+  "BV1VKnJzCEKyp1": {
+   "seconds": [
+    4.55,
+    8.17
+   ],
+   "decodedBytes": [
+    41193,
+    71442
+   ],
+   "duration": 254,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=115275093644016&bvid=BV1VKnJzCEKy&cid=32690472714&p=1&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 254
+  },
+  "BV1axKZ6AEKsp2": {
+   "seconds": [
+    4.14,
+    7.78
+   ],
+   "decodedBytes": [
+    37918,
+    68045
+   ],
+   "duration": 158,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=116837807363331&bvid=BV1axKZ6AEKs&cid=39527974182&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 158
+  },
+  "BV1gF4m1A7n1p1": {
+   "seconds": [
+    6.17,
+    9.79
+   ],
+   "decodedBytes": [
+    37355,
+    60259
+   ],
+   "duration": 255,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=1203680783&bvid=BV1gF4m1A7n1&cid=1520270009&p=1&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 255
+  },
+  "BV1jENczZEhUp2": {
+   "seconds": [
+    5.58,
+    9.2
+   ],
+   "decodedBytes": [
+    49768,
+    80009
+   ],
+   "duration": 155,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=116203813215776&bvid=BV1jENczZEhU&cid=36596616955&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 155
+  },
+  "BV1ju5uzuEjQp2": {
+   "seconds": [
+    5.37,
+    9.0
+   ],
+   "decodedBytes": [
+    42084,
+    68598
+   ],
+   "duration": 230,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=114472807112433&bvid=BV1ju5uzuEjQ&cid=29858204998&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 230
+  },
+  "BV1ku4y1p7Ngp1": {
+   "seconds": [
+    4.61,
+    8.25
+   ],
+   "decodedBytes": [
+    31594,
+    55192
+   ],
+   "duration": 157,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=917362827&bvid=BV1ku4y1p7Ng&cid=1304061131&p=1&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 157
+  },
+  "BV1sZ421y75ip2": {
+   "seconds": [
+    5.95,
+    9.56
+   ],
+   "decodedBytes": [
+    39275,
+    60391
+   ],
+   "duration": 128.83,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=1151148380&bvid=BV1sZ421y75i&cid=1449378442&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 130
+  },
+  "BV1vQ4y1J7kEp2": {
+   "seconds": [
+    3.41,
+    7.07
+   ],
+   "decodedBytes": [
+    21146,
+    42246
+   ],
+   "duration": 60.8,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=705447239&bvid=BV1vQ4y1J7kE&cid=1320026611&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 62
+  },
+  "BV1wryWBUEdop2": {
+   "seconds": [
+    6.24,
+    9.86
+   ],
+   "decodedBytes": [
+    55193,
+    85503
+   ],
+   "duration": 140,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=115457663246312&bvid=BV1wryWBUEdo&cid=33502593866&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 140
+  },
+  "BV131421C7R6p1": {
+   "seconds": [
+    3.27,
+    6.88
+   ],
+   "decodedBytes": [
+    25103,
+    46647
+   ],
+   "duration": 141,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=1555691646&bvid=BV131421C7R6&cid=1581295042&p=1&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 141
+  },
+  "BV1imKdzJE8mp2": {
+   "seconds": [
+    2.58,
+    6.31
+   ],
+   "decodedBytes": [
+    24881,
+    55802
+   ],
+   "duration": 122,
+   "url": "https://player.bilibili.com/player.html?isOutside=true&aid=114749547224607&bvid=BV1imKdzJE8m&cid=30710170966&p=2&autoplay=1&muted=0",
+   "muted": false,
+   "volume": 1,
+   "expected": 122
+  },
+  "7LE1Y9xTc6jMm1upa49lIz": {
+   "seconds": [
+    1.93,
+    7.45
+   ],
+   "decodedBytes": [
+    27272,
+    93414
+   ],
+   "duration": 29.71,
+   "url": "https://open.spotify.com/embed/track/7LE1Y9xTc6jMm1upa49lIz",
+   "muted": false,
+   "volume": 0.8,
+   "expected": null
+  },
+  "7pqNdZtuKv0T1oCgCWYvvO": {
+   "seconds": [
+    1.08,
+    6.59
+   ],
+   "decodedBytes": [
+    16927,
+    83069
+   ],
+   "duration": 26.31,
+   "url": "https://open.spotify.com/embed/track/7pqNdZtuKv0T1oCgCWYvvO",
+   "muted": false,
+   "volume": 0.8,
+   "expected": null
+  },
+  "51YulDuviCu3ixJGm90DQd": {
+   "seconds": [
+    1.53,
+    7.03
+   ],
+   "decodedBytes": [
+    22256,
+    88398
+   ],
+   "duration": 15.81,
+   "url": "https://open.spotify.com/embed/track/51YulDuviCu3ixJGm90DQd",
+   "muted": false,
+   "volume": 0.8,
+   "expected": null
+  }
+ },
+ "albumTracks": [
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "0004mUvM4BOG7N",
+   "title": "须佐佐助CG概念BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90097",
+   "form": "宇智波佐助「须佐能乎」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0004mUvM4BOG7N",
+    "title": "须佐佐助CG概念BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "002k2YS20UUgGp",
+   "title": "羁绊连结（鸣人九喇嘛连结角色曲）",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90312",
+   "form": "漩涡鸣人「九喇嘛连结」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002k2YS20UUgGp",
+    "title": "羁绊连结（鸣人九喇嘛连结角色曲） - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "004E4PSV04AMfn",
+   "title": "秽土鼬概念BGM03",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90084",
+   "form": "宇智波鼬「秽土转生」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004E4PSV04AMfn",
+    "title": "秽土鼬概念BGM03 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "000SFXDx3lIM7J",
+   "title": "鸣人九喇嘛连结招募CG BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90312",
+   "form": "漩涡鸣人「九喇嘛连结」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000SFXDx3lIM7J",
+    "title": "鸣人九喇嘛连结招募CG BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "003YOtnz1JRJyt",
+   "title": "百豪樱CG概念BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90230",
+   "form": "春野樱「百豪」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003YOtnz1JRJyt",
+    "title": "百豪樱CG概念BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "002Wfmdr0IpjE9",
+   "title": "青年艾招募CG BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90326",
+   "form": "艾「青年」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002Wfmdr0IpjE9",
+    "title": "青年艾招募CG BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001uREBK13EhGc",
+   "title": "秽土鼬概念BGM02",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90084",
+   "form": "宇智波鼬「秽土转生」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001uREBK13EhGc",
+    "title": "秽土鼬概念BGM02 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001uU2EG3uNnE6",
+   "title": "仙人兜CG概念BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90270",
+   "form": "药师兜「仙人模式」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001uU2EG3uNnE6",
+    "title": "仙人兜CG概念BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "000u5tCu0HHhun",
+   "title": "初代奇拉比概念BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000u5tCu0HHhun",
+    "title": "初代奇拉比概念BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "002Xo8gY05cU8z",
+   "title": "忍战奇拉比CG概念BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90181",
+   "form": "奇拉比「忍界大战」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002Xo8gY05cU8z",
+    "title": "忍战奇拉比CG概念BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "0048Hz9b1I1p9h",
+   "title": "佩恩天道超CG概念BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90321",
+   "form": "佩恩·天道「超」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0048Hz9b1I1p9h",
+    "title": "佩恩天道超CG概念BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001DaHF938yL4h",
+   "title": "木叶丸CG概念BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001DaHF938yL4h",
+    "title": "木叶丸CG概念BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "000rBBRr1RhuQT",
+   "title": "秽土斑CG概念BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90106",
+   "form": "宇智波斑「秽土转生」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000rBBRr1RhuQT",
+    "title": "秽土斑CG概念BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001ZIw9n0b24vQ",
+   "title": "秽土鼬概念BGM01",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90084",
+   "form": "宇智波鼬「秽土转生」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001ZIw9n0b24vQ",
+    "title": "秽土鼬概念BGM01 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "004BbJKk21XmGI",
+   "title": "秽土水门CG概念BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90101",
+   "form": "波风水门「秽土转生」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004BbJKk21XmGI",
+    "title": "秽土水门CG概念BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "000k6kQU2zNEtP",
+   "title": "秽土迪达拉CG概念BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90248",
+   "form": "迪达拉「秽土转生」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000k6kQU2zNEtP",
+    "title": "秽土迪达拉CG概念BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "0046gvl107ZjjG",
+   "title": "黑土CG概念BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0046gvl107ZjjG",
+    "title": "黑土CG概念BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "003UGHlF0IMWwX",
+   "title": "达鲁伊概念CG BGM01",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003UGHlF0IMWwX",
+    "title": "达鲁伊概念CG BGM01 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001DIEqA3fI5NU",
+   "title": "达鲁伊概念CG BGM02",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001DIEqA3fI5NU",
+    "title": "达鲁伊概念CG BGM02 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001kMaMD29DC6g",
+   "title": "夜凯概念CG BGM01",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90245",
+   "form": "迈特凯「死门」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001kMaMD29DC6g",
+    "title": "夜凯概念CG BGM01 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001HmCVc0CjadH",
+   "title": "夜凯概念CG BGM02",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90245",
+   "form": "迈特凯「死门」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001HmCVc0CjadH",
+    "title": "夜凯概念CG BGM02 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "002cPDgo2blBsy",
+   "title": "八重樱",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002cPDgo2blBsy",
+    "title": "八重樱 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "003HOJYt0dqc17",
+   "title": "血舞·平目鲽",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003HOJYt0dqc17",
+    "title": "血舞·平目鲽 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "002fDd3C447IQC",
+   "title": "渺",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002fDd3C447IQC",
+    "title": "渺 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "003D3Pyb03bvdz",
+   "title": "闇",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003D3Pyb03bvdz",
+    "title": "闇 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001lUlBn2peJHe",
+   "title": "永恒万花筒写轮眼佐助CG音乐",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90313",
+   "form": "宇智波佐助「永恒万花筒」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001lUlBn2peJHe",
+    "title": "永恒万花筒写轮眼佐助CG音乐 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "0003fTAc3kxjow",
+   "title": "笼碎目开",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0003fTAc3kxjow",
+    "title": "笼碎目开 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001me6ul1R7Kti",
+   "title": "解斑CG BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90421",
+   "form": "宇智波斑「秽土转生·解」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001me6ul1R7Kti",
+    "title": "解斑CG BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "0027n9ht0FI2Eo",
+   "title": "天束森罗-解斑主题曲",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90421",
+   "form": "宇智波斑「秽土转生·解」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0027n9ht0FI2Eo",
+    "title": "天束森罗-解斑主题曲 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "002a4N4e1FF4xq",
+   "title": "地解神逐-解斑主题曲",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90421",
+   "form": "宇智波斑「秽土转生·解」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002a4N4e1FF4xq",
+    "title": "地解神逐-解斑主题曲 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "004ZqqRW3xrj5Y",
+   "title": "楔",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004ZqqRW3xrj5Y",
+    "title": "楔 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "0048knjU2xFtcW",
+   "title": "博人桃式显现CG",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "99101",
+   "form": "漩涡博人「桃式显现」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0048knjU2xFtcW",
+    "title": "博人桃式显现CG - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "000t4Ccf0Ym2nx",
+   "title": "大筒木桃式CG",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "99050",
+   "form": "大筒木桃式",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000t4Ccf0Ym2nx",
+    "title": "大筒木桃式CG - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "0018VeZR4Yzb7n",
+   "title": "元气夏日鼬CG",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0018VeZR4Yzb7n",
+    "title": "元气夏日鼬CG - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "0022VpLt2DWDIL",
+   "title": "雏田的婚礼",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0022VpLt2DWDIL",
+    "title": "雏田的婚礼 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001eRXkL2xj1Rz",
+   "title": "地缶云诀",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001eRXkL2xj1Rz",
+    "title": "地缶云诀 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "003p0Dr81KkHr7",
+   "title": "苍蓝之魂-忍界大战李洛克主题曲",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90238",
+   "form": "李洛克「忍界大战」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003p0Dr81KkHr7",
+    "title": "苍蓝之魂-忍界大战李洛克主题曲 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "00343U5t1kcFl8",
+   "title": "卡卡西的写轮眼",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/00343U5t1kcFl8",
+    "title": "卡卡西的写轮眼 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001LwHcc0mwrL6",
+   "title": "写轮眼的卡卡西",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001LwHcc0mwrL6",
+    "title": "写轮眼的卡卡西 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "003VQ4Pp1q7JSV",
+   "title": "人形劇",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003VQ4Pp1q7JSV",
+    "title": "人形劇 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "000c0UeY4QVlsq",
+   "title": "豪杰物语一·三忍共战",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000c0UeY4QVlsq",
+    "title": "豪杰物语一·三忍共战 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "001Ubzut37Lk3n",
+   "title": "豪杰物语二·云鹤当归",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001Ubzut37Lk3n",
+    "title": "豪杰物语二·云鹤当归 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "003nLJUV4OhNfQ",
+   "title": "豪杰物语番外·打完收工",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003nLJUV4OhNfQ",
+    "title": "豪杰物语番外·打完收工 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "003jopdk2QCm88",
+   "title": "血刃",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003jopdk2QCm88",
+    "title": "血刃 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "002oYBEu1dV4BR",
+   "title": "光轮冰棍启发旋毛自来也双式丸",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002oYBEu1dV4BR",
+    "title": "光轮冰棍启发旋毛自来也双式丸 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "003U4nLF3beQ11",
+   "title": "裂空天光斩空闪",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003U4nLF3beQ11",
+    "title": "裂空天光斩空闪 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "高招忍者CG OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0015BgNw1NAQ7u",
+   "id": "004RSWYB37nWhd",
+   "title": "朧",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004RSWYB37nWhd",
+    "title": "朧 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "0045QCbI2JqTTx",
+   "title": "砂隐村白昼版",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0045QCbI2JqTTx",
+    "title": "砂隐村白昼版 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "003amfjl16dO3B",
+   "title": "砂隐村黑夜版",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003amfjl16dO3B",
+    "title": "砂隐村黑夜版 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "003bzB4g1yd2Ao",
+   "title": "晓组织概念曲",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003bzB4g1yd2Ao",
+    "title": "晓组织概念曲 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "004U3QlV0artdl",
+   "title": "重建木叶",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004U3QlV0artdl",
+    "title": "重建木叶 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "001xGs4L4Hook2",
+   "title": "雷隐村专属决斗场BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001xGs4L4Hook2",
+    "title": "雷隐村专属决斗场BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "004SvFmM4IiNpB",
+   "title": "砂隐村专属决斗场BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004SvFmM4IiNpB",
+    "title": "砂隐村专属决斗场BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "004dvOVD1SUv2U",
+   "title": "雾隐村专属决斗场BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004dvOVD1SUv2U",
+    "title": "雾隐村专属决斗场BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "0025gBvN4FxZul",
+   "title": "雨隐村专属决斗场BGM",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0025gBvN4FxZul",
+    "title": "雨隐村专属决斗场BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "004GDh804IDeY1",
+   "title": "春日花语",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004GDh804IDeY1",
+    "title": "春日花语 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "002uWfFa14EHpu",
+   "title": "冬日暖阳",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002uWfFa14EHpu",
+    "title": "冬日暖阳 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "001egGVq07YkhH",
+   "title": "秋日回忆",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001egGVq07YkhH",
+    "title": "秋日回忆 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "0018WCWQ4eGkRm",
+   "title": "夏日序曲",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0018WCWQ4eGkRm",
+    "title": "夏日序曲 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "0010isIA23tvt9",
+   "title": "初夏的汽笛",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0010isIA23tvt9",
+    "title": "初夏的汽笛 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "000yGCL131N3xO",
+   "title": "残暑的流星",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000yGCL131N3xO",
+    "title": "残暑的流星 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "世界观概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0011bkV21QKVfn",
+   "id": "003uNr9U0KUMS9",
+   "title": "午后小憩",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003uNr9U0KUMS9",
+    "title": "午后小憩 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "002kf5T63ae67k",
+   "title": "现世",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90511",
+   "form": "宇智波带土「十尾人柱力」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002kf5T63ae67k",
+    "title": "现世 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "000rrWFy3RWKYe",
+   "title": "立世",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90511",
+   "form": "宇智波带土「十尾人柱力」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000rrWFy3RWKYe",
+    "title": "立世 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "003eLHw33iVWIE",
+   "title": "马力全开",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003eLHw33iVWIE",
+    "title": "马力全开 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "0018h7cA08LHpN",
+   "title": "咔呲!",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0018h7cA08LHpN",
+    "title": "咔呲! - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "001GH5NC46kVRb",
+   "title": "哈!",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90523",
+   "form": "纲手「传说中的三忍」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001GH5NC46kVRb",
+    "title": "哈! - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "000Pcnqf3SoYli",
+   "title": "咩!",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90523",
+   "form": "纲手「传说中的三忍」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000Pcnqf3SoYli",
+    "title": "咩! - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "000Zu0at0VITzt",
+   "title": "咩! (纯享版)",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90523",
+   "form": "纲手「传说中的三忍」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000Zu0at0VITzt",
+    "title": "咩! (纯享版) - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "001Uftiu1WFflr",
+   "title": "I Lived to Defeat You",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90495",
+   "form": "宇智波佐助「兄弟之战」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001Uftiu1WFflr",
+    "title": "I Lived to Defeat You - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "002SKG612bYJEi",
+   "title": "黒き翼",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90543",
+   "form": "宇智波鼬「晓·朱」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002SKG612bYJEi",
+    "title": "黒き翼 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "0034fp1U1zjanf",
+   "title": "幻の影",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90543",
+   "form": "宇智波鼬「晓·朱」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0034fp1U1zjanf",
+    "title": "幻の影 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "003COYVE3RA6AX",
+   "title": "幻の影 (伴奏)",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90543",
+   "form": "宇智波鼬「晓·朱」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003COYVE3RA6AX",
+    "title": "幻の影 (伴奏) - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "000PCQYK0j24iJ",
+   "title": "壳",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "99104",
+   "form": "川木「楔二」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000PCQYK0j24iJ",
+    "title": "壳 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "2026年原创高招系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003p1Gyb2zUQJ3",
+   "id": "004T3DvS16qgSb",
+   "title": "容器",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "99104",
+   "form": "川木「楔二」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004T3DvS16qgSb",
+    "title": "容器 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "001nViur2r98uj",
+   "title": "夕落长空",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001nViur2r98uj",
+    "title": "夕落长空 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "000iMKkX2U2jCF",
+   "title": "痛入轮回",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000iMKkX2U2jCF",
+    "title": "痛入轮回 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "0029t8Mh0uP7RX",
+   "title": "木叶宗师 (黄英华版)",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0029t8Mh0uP7RX",
+    "title": "木叶宗师 (黄英华版) - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "0004uLLQ3hTA5y",
+   "title": "木叶宗师",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0004uLLQ3hTA5y",
+    "title": "木叶宗师 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "001c8cut29mu9P",
+   "title": "盛夏之约",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001c8cut29mu9P",
+    "title": "盛夏之约 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "004CYe4K4N76jp",
+   "title": "圣诞派对",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004CYe4K4N76jp",
+    "title": "圣诞派对 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "000Q8f5J0WUx5A",
+   "title": "虎年庙会",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000Q8f5J0WUx5A",
+    "title": "虎年庙会 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "0040BZaQ0B1whw",
+   "title": "Let's battle",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0040BZaQ0B1whw",
+    "title": "Let's battle - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "001aQBQq2gwCq6",
+   "title": "兔年大吉",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001aQBQq2gwCq6",
+    "title": "兔年大吉 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "000lRg5j0KfKqj",
+   "title": "新春邮局",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000lRg5j0KfKqj",
+    "title": "新春邮局 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "002fBSGs1jlmyi",
+   "title": "牛气冲天",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002fBSGs1jlmyi",
+    "title": "牛气冲天 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "001vUDhA3gz4ev",
+   "title": "歌舞贺新春",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001vUDhA3gz4ev",
+    "title": "歌舞贺新春 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "004L9HDk1zIjmn",
+   "title": "守鹤送运来",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004L9HDk1zIjmn",
+    "title": "守鹤送运来 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "001atB1C03nnqp",
+   "title": "女团登场",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001atB1C03nnqp",
+    "title": "女团登场 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "00459O7m3bIDln",
+   "title": "谨贺新春",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/00459O7m3bIDln",
+    "title": "谨贺新春 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "003SPg7K3vcQYO",
+   "title": "创立之战",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003SPg7K3vcQYO",
+    "title": "创立之战 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "001vG1971uCBhV",
+   "title": "忍者之路",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001vG1971uCBhV",
+    "title": "忍者之路 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "原创系列概念曲OST（《火影忍者》手游）",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/003i3nO71Tcscs",
+   "id": "0008jzi53yC0Lr",
+   "title": "天天下峨眉",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90424",
+   "form": "天天「峨眉宗师」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0008jzi53yC0Lr",
+    "title": "天天下峨眉 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "决斗场见 游戏音乐",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/000Hdi774aDVpF",
+   "id": "001maXi41Ixonv",
+   "title": "决斗场见-决斗场BGM",
+   "subtitle": "",
+   "issuer": "腾讯",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001maXi41Ixonv",
+    "title": "决斗场见-决斗场BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "决斗场见 游戏音乐",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/000Hdi774aDVpF",
+   "id": "004Xx1Xv41BRoj",
+   "title": "决斗场见-主场景BGM",
+   "subtitle": "",
+   "issuer": "腾讯",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004Xx1Xv41BRoj",
+    "title": "决斗场见-主场景BGM - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "决斗场见 游戏音乐",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/000Hdi774aDVpF",
+   "id": "0018Sj2j3jQYMg",
+   "title": "决斗场见-战斗音乐",
+   "subtitle": "",
+   "issuer": "腾讯",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0018Sj2j3jQYMg",
+    "title": "决斗场见-战斗音乐 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "漂泊武士",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/00126zdQ47G4FG",
+   "id": "004ck0MK16PbW9",
+   "title": "漂泊世界观",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/004ck0MK16PbW9",
+    "title": "漂泊世界观 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "漂泊武士",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/00126zdQ47G4FG",
+   "id": "0016LJ432aICCT",
+   "title": "命运的抉择",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0016LJ432aICCT",
+    "title": "命运的抉择 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "漂泊武士",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/00126zdQ47G4FG",
+   "id": "002CmjbY0aYGpY",
+   "title": "漂泊六道动态漫音乐",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90393",
+   "form": "佩恩·六道「漂泊浪客」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002CmjbY0aYGpY",
+    "title": "漂泊六道动态漫音乐 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "漂泊武士",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/00126zdQ47G4FG",
+   "id": "001yOxPt2tEzs1",
+   "title": "痛入轮回",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001yOxPt2tEzs1",
+    "title": "痛入轮回 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "漂泊武士",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/00126zdQ47G4FG",
+   "id": "001Z1rIO398Nbq",
+   "title": "夕落长空",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001Z1rIO398Nbq",
+    "title": "夕落长空 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "漂泊武士",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/00126zdQ47G4FG",
+   "id": "001EHPDl2xhfoc",
+   "title": "漂泊浪客",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/001EHPDl2xhfoc",
+    "title": "漂泊浪客 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "漂泊武士",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/00126zdQ47G4FG",
+   "id": "0024CMxG1fBeiQ",
+   "title": "铃音颂愿",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0024CMxG1fBeiQ",
+    "title": "铃音颂愿 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "不熄的光（《火影忍者》手游重燃主题曲）纯音乐remix",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/002cK7rJ3qysfL",
+   "id": "003Kf3JV4PH2fW",
+   "title": "不熄的光钢琴版 (Remix)",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003Kf3JV4PH2fW",
+    "title": "不熄的光钢琴版 (Remix) - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "不熄的光（《火影忍者》手游重燃主题曲）纯音乐remix",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/002cK7rJ3qysfL",
+   "id": "002AMRl72U16AN",
+   "title": "不熄的光决斗场版 (Remix)",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/002AMRl72U16AN",
+    "title": "不熄的光决斗场版 (Remix) - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "不熄的光（《火影忍者》手游重燃主题曲）纯音乐remix",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/002cK7rJ3qysfL",
+   "id": "0038Xiy10duY7v",
+   "title": "不熄的光主城版 (Remix)",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/0038Xiy10duY7v",
+    "title": "不熄的光主城版 (Remix) - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  },
+  {
+   "album": "侠隐江湖",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/00043c3a0nTXzP",
+   "id": "000K3GX920Ty8w",
+   "title": "行影照江湖 (火影忍者手游 remix)",
+   "subtitle": "照美冥［侠隐江湖］印象曲",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90389",
+   "form": "照美冥「侠隐江湖」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000K3GX920Ty8w",
+    "title": "行影照江湖 (火影忍者手游 remix) - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "鹤泊（漂泊小南主题曲）-single",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/002fjxo63NAH9a",
+   "id": "000I6pHk4ZuMj7",
+   "title": "鹤泊（漂泊小南主题曲）feat.高梨康治",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "90417",
+   "form": "小南「漂泊浪客」",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/000I6pHk4ZuMj7",
+    "title": "鹤泊（漂泊小南主题曲）feat.高梨康治 - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "已归属"
+  },
+  {
+   "album": "火影忍者八周年总决赛",
+   "albumUrl": "https://y.qq.com/n/ryqq_v2/albumDetail/0029EDXM467Ii2",
+   "id": "003VSyup4WVrLI",
+   "title": "火影忍者原创主题组曲 (Live)",
+   "subtitle": "",
+   "issuer": "独立发行",
+   "credit": "火影忍者手游",
+   "formId": "",
+   "form": "",
+   "page": {
+    "url": "https://y.qq.com/n/ryqq_v2/songDetail/003VSyup4WVrLI",
+    "title": "火影忍者原创主题组曲 (Live) - 火影忍者手游 - QQ音乐-千万正版音乐海量无损曲库新歌热歌天天畅听的高品质音乐平台！",
+    "ok": true
+   },
+   "status": "未归属具体形态"
+  }
+ ],
+ "recruitSearch": [
+  {
+   "id": "90010",
+   "form": "自来也",
+   "period": "2016-01",
+   "catalogQuery": "自来也 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E8%87%AA%E6%9D%A5%E4%B9%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 1,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E8%87%AA%E6%9D%A5%E4%B9%9F+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "自来也 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90022",
+   "form": "宇智波鼬",
+   "period": "2016-03",
+   "catalogQuery": "宇智波鼬 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%AE%87%E6%99%BA%E6%B3%A2%E9%BC%AC+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%AE%87%E6%99%BA%E6%B3%A2%E9%BC%AC+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "宇智波鼬 火影手游 角色曲",
+   "officialVideoResults": 2
+  },
+  {
+   "id": "90021",
+   "form": "大蛇丸",
+   "period": "2016-05",
+   "catalogQuery": "大蛇丸 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%A4%A7%E8%9B%87%E4%B8%B8+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 33,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%9B%87%E4%B8%B8+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "大蛇丸 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90038",
+   "form": "迪达拉",
+   "period": "2016-07",
+   "catalogQuery": "迪达拉 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E8%BF%AA%E8%BE%BE%E6%8B%89+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 34,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E8%BF%AA%E8%BE%BE%E6%8B%89+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "迪达拉 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90011",
+   "form": "波风水门",
+   "period": "2016-09",
+   "catalogQuery": "波风水门 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E6%B3%A2%E9%A3%8E%E6%B0%B4%E9%97%A8+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E6%B3%A2%E9%A3%8E%E6%B0%B4%E9%97%A8+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "波风水门 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90057",
+   "form": "小南",
+   "period": "2016-11",
+   "catalogQuery": "小南 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%B0%8F%E5%8D%97+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 5,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/15228398913718987"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%8D%97+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "小南 火影手游 角色曲",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90055",
+   "form": "佩恩「天道」",
+   "period": "2017-01",
+   "catalogQuery": "天道佩恩 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%A4%A9%E9%81%93%E4%BD%A9%E6%81%A9+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 1,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E9%81%93%E4%BD%A9%E6%81%A9+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "天道佩恩 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90094",
+   "form": "宇智波止水",
+   "period": "2017-03",
+   "catalogQuery": "宇智波止水 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%AE%87%E6%99%BA%E6%B3%A2%E6%AD%A2%E6%B0%B4+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%AE%87%E6%99%BA%E6%B3%A2%E6%AD%A2%E6%B0%B4+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "宇智波止水 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90054",
+   "form": "宇智波鼬「须佐能乎」",
+   "period": "2017-05",
+   "catalogQuery": "须佐能乎宇智波鼬 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E9%A1%BB%E4%BD%90%E8%83%BD%E4%B9%8E%E5%AE%87%E6%99%BA%E6%B3%A2%E9%BC%AC+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E9%A1%BB%E4%BD%90%E8%83%BD%E4%B9%8E%E5%AE%87%E6%99%BA%E6%B3%A2%E9%BC%AC+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "须佐能乎宇智波鼬 火影手游 角色曲",
+   "officialVideoResults": 2
+  },
+  {
+   "id": "90095",
+   "form": "旗木卡卡西「万花筒写轮眼」",
+   "period": "2017-07",
+   "catalogQuery": "万花筒写轮眼旗木卡卡西 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%B8%87%E8%8A%B1%E7%AD%92%E5%86%99%E8%BD%AE%E7%9C%BC%E6%97%97%E6%9C%A8%E5%8D%A1%E5%8D%A1%E8%A5%BF+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E4%B8%87%E8%8A%B1%E7%AD%92%E5%86%99%E8%BD%AE%E7%9C%BC%E6%97%97%E6%9C%A8%E5%8D%A1%E5%8D%A1%E8%A5%BF+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "万花筒写轮眼旗木卡卡西 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90174",
+   "form": "神秘面具男",
+   "period": "2017-09",
+   "catalogQuery": "神秘面具男 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E7%A5%9E%E7%A7%98%E9%9D%A2%E5%85%B7%E7%94%B7+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E7%A5%9E%E7%A7%98%E9%9D%A2%E5%85%B7%E7%94%B7+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "神秘面具男 火影手游 角色曲",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90058",
+   "form": "漩涡鸣人「仙人模式」",
+   "period": "2017-11",
+   "catalogQuery": "仙人模式漩涡鸣人 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%BB%99%E4%BA%BA%E6%A8%A1%E5%BC%8F%E6%BC%A9%E6%B6%A1%E9%B8%A3%E4%BA%BA+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E4%BB%99%E4%BA%BA%E6%A8%A1%E5%BC%8F%E6%BC%A9%E6%B6%A1%E9%B8%A3%E4%BA%BA+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "仙人模式漩涡鸣人 火影手游 角色曲",
+   "officialVideoResults": 2
+  },
+  {
+   "id": "90025",
+   "form": "千手扉间",
+   "period": "2018-01",
+   "catalogQuery": "千手扉间 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%8D%83%E6%89%8B%E6%89%89%E9%97%B4+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%8D%83%E6%89%8B%E6%89%89%E9%97%B4+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "千手扉间 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90056",
+   "form": "奇拉比",
+   "period": "2018-03",
+   "catalogQuery": "奇拉比 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%A5%87%E6%8B%89%E6%AF%94+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 2,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%A5%87%E6%8B%89%E6%AF%94+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "奇拉比 火影手游 角色曲",
+   "officialVideoResults": 3
+  },
+  {
+   "id": "90060",
+   "form": "艾「四代目雷影」",
+   "period": "2018-05",
+   "catalogQuery": "四代目雷影艾 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%9B%9B%E4%BB%A3%E7%9B%AE%E9%9B%B7%E5%BD%B1%E8%89%BE+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 9,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%9B%9B%E4%BB%A3%E7%9B%AE%E9%9B%B7%E5%BD%B1%E8%89%BE+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "四代目雷影艾 火影手游 角色曲",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90059",
+   "form": "宇智波佐助「万花筒写轮眼」",
+   "period": "2018-07",
+   "catalogQuery": "万花筒写轮眼宇智波佐助 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%B8%87%E8%8A%B1%E7%AD%92%E5%86%99%E8%BD%AE%E7%9C%BC%E5%AE%87%E6%99%BA%E6%B3%A2%E4%BD%90%E5%8A%A9+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E4%B8%87%E8%8A%B1%E7%AD%92%E5%86%99%E8%BD%AE%E7%9C%BC%E5%AE%87%E6%99%BA%E6%B3%A2%E4%BD%90%E5%8A%A9+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "万花筒写轮眼宇智波佐助 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90024",
+   "form": "千手柱间",
+   "period": "2018-09",
+   "catalogQuery": "千手柱间 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%8D%83%E6%89%8B%E6%9F%B1%E9%97%B4+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%8D%83%E6%89%8B%E6%9F%B1%E9%97%B4+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "千手柱间 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90061",
+   "form": "照美冥「五代目水影」",
+   "period": "2018-11",
+   "catalogQuery": "五代目水影照美冥 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%BA%94%E4%BB%A3%E7%9B%AE%E6%B0%B4%E5%BD%B1%E7%85%A7%E7%BE%8E%E5%86%A5+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E7%85%A7%E7%BE%8E%E5%86%A5%E4%BA%94%E4%BB%A3%E7%9B%AE%E6%B0%B4%E5%BD%B1+%E5%BF%8D%E8%80%85%E4%B8%BB%E9%A2%98%E6%9B%B2",
+   "videoTerm": "照美冥五代目水影 忍者主题曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90100",
+   "form": "宇智波斑",
+   "period": "2019-01",
+   "catalogQuery": "宇智波斑 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%AE%87%E6%99%BA%E6%B3%A2%E6%96%91+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%AE%87%E6%99%BA%E6%B3%A2%E6%96%91+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "宇智波斑 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90230",
+   "form": "春野樱「百豪」",
+   "period": "2019-03",
+   "catalogQuery": "百豪春野樱 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E7%99%BE%E8%B1%AA%E6%98%A5%E9%87%8E%E6%A8%B1+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [
+    {
+     "id": "003YOtnz1JRJyt",
+     "title": "百豪樱CG概念BGM",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E7%99%BE%E8%B1%AA%E6%98%A5%E9%87%8E%E6%A8%B1+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "百豪春野樱 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90098",
+   "form": "长门「秽土转生」",
+   "period": "2019-05",
+   "catalogQuery": "长门秽土转生 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E9%95%BF%E9%97%A8%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E9%95%BF%E9%97%A8%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "长门秽土转生 火影手游 角色曲",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90191",
+   "form": "大蛇丸「晓」",
+   "period": "2019-07",
+   "catalogQuery": "晓大蛇丸 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E6%99%93%E5%A4%A7%E8%9B%87%E4%B8%B8+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 33,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E6%99%93%E5%A4%A7%E8%9B%87%E4%B8%B8+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "晓大蛇丸 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90272",
+   "form": "猿飞日斩「秽土转生」",
+   "period": "2019-09",
+   "catalogQuery": "猿飞日斩秽土转生 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E7%8C%BF%E9%A3%9E%E6%97%A5%E6%96%A9%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E7%8C%BF%E9%A3%9E%E6%97%A5%E6%96%A9%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "猿飞日斩秽土转生 火影手游 角色曲",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90240",
+   "form": "我爱罗「忍界大战」",
+   "period": "2019-11",
+   "catalogQuery": "忍界大战我爱罗 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%BF%8D%E7%95%8C%E5%A4%A7%E6%88%98%E6%88%91%E7%88%B1%E7%BD%97+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%BF%8D%E7%95%8C%E5%A4%A7%E6%88%98%E6%88%91%E7%88%B1%E7%BD%97+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "忍界大战我爱罗 火影手游 角色曲",
+   "officialVideoResults": 2
+  },
+  {
+   "id": "90101",
+   "form": "波风水门「秽土转生」",
+   "period": "2020-01",
+   "catalogQuery": "波风水门秽土转生 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E6%B3%A2%E9%A3%8E%E6%B0%B4%E9%97%A8%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/15219527029621693"
+   },
+   "music": [
+    {
+     "id": "004BbJKk21XmGI",
+     "title": "秽土水门CG概念BGM",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E6%B3%A2%E9%A3%8E%E6%B0%B4%E9%97%A8%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "波风水门秽土转生 火影手游 角色曲",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90082",
+   "form": "药师兜「半蛇斗篷」",
+   "period": "2020-03",
+   "catalogQuery": "半蛇斗篷药师兜 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%8D%8A%E8%9B%87%E6%96%97%E7%AF%B7%E8%8D%AF%E5%B8%88%E5%85%9C+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/15228164162718444"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%8D%8A%E8%9B%87%E6%96%97%E7%AF%B7%E8%8D%AF%E5%B8%88%E5%85%9C+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "半蛇斗篷药师兜 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90083",
+   "form": "纲手「百豪」",
+   "period": "2020-05",
+   "catalogQuery": "百豪纲手 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E7%99%BE%E8%B1%AA%E7%BA%B2%E6%89%8B+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/15216907229596576"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E7%99%BE%E8%B1%AA%E7%BA%B2%E6%89%8B+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "百豪纲手 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90099",
+   "form": "漩涡鸣人「九尾查克拉」",
+   "period": "2020-07",
+   "catalogQuery": "九尾查克拉漩涡鸣人 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%B9%9D%E5%B0%BE%E6%9F%A5%E5%85%8B%E6%8B%89%E6%BC%A9%E6%B6%A1%E9%B8%A3%E4%BA%BA+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/21628690693622047"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E4%B9%9D%E5%B0%BE%E6%9F%A5%E5%85%8B%E6%8B%89%E6%BC%A9%E6%B6%A1%E9%B8%A3%E4%BA%BA+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "九尾查克拉漩涡鸣人 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90183",
+   "form": "千手扉间「秽土转生」",
+   "period": "2020-09",
+   "catalogQuery": "千手扉间秽土转生 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%8D%83%E6%89%8B%E6%89%89%E9%97%B4%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/43373899987029596"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%8D%83%E6%89%8B%E6%89%89%E9%97%B4%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "千手扉间秽土转生 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "99009",
+   "form": "猿飞木叶丸",
+   "period": "2020-11",
+   "catalogQuery": "猿飞木叶丸 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E7%8C%BF%E9%A3%9E%E6%9C%A8%E5%8F%B6%E4%B8%B8+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 36,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/64029504632261885"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E7%8C%BF%E9%A3%9E%E6%9C%A8%E5%8F%B6%E4%B8%B8+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "猿飞木叶丸 火影手游 角色曲",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90081",
+   "form": "“宇智波斑”「白面具」",
+   "period": "2021-01",
+   "catalogQuery": "白面具“宇智波斑” 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E7%99%BD%E9%9D%A2%E5%85%B7%E2%80%9C%E5%AE%87%E6%99%BA%E6%B3%A2%E6%96%91%E2%80%9D+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/80979626779739854"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%9D%A2%E5%85%B7%E2%80%9C%E5%AE%87%E6%99%BA%E6%B3%A2%E6%96%91%E2%80%9D+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "白面具“宇智波斑” 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90248",
+   "form": "迪达拉「秽土转生」",
+   "period": "2021-03",
+   "catalogQuery": "迪达拉秽土转生 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E8%BF%AA%E8%BE%BE%E6%8B%89%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": [
+    {
+     "id": "000k6kQU2zNEtP",
+     "title": "秽土迪达拉CG概念BGM",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E8%BF%AA%E8%BE%BE%E6%8B%89%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "迪达拉秽土转生 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90106",
+   "form": "宇智波斑「秽土转生」",
+   "period": "2021-05",
+   "catalogQuery": "宇智波斑秽土转生 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%AE%87%E6%99%BA%E6%B3%A2%E6%96%91%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://game.xiaomi.com/viewpoint/1214995289_1617698471263_14"
+   },
+   "music": [
+    {
+     "id": "000rBBRr1RhuQT",
+     "title": "秽土斑CG概念BGM",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%AE%87%E6%99%BA%E6%B3%A2%E6%96%91%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "宇智波斑秽土转生 火影手游 角色曲",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90097",
+   "form": "宇智波佐助「须佐能乎」",
+   "period": "2021-07",
+   "catalogQuery": "须佐能乎宇智波佐助 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E9%A1%BB%E4%BD%90%E8%83%BD%E4%B9%8E%E5%AE%87%E6%99%BA%E6%B3%A2%E4%BD%90%E5%8A%A9+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://game.xiaomi.com/viewpoint/1214995289_1623053767861_14"
+   },
+   "music": [
+    {
+     "id": "0004mUvM4BOG7N",
+     "title": "须佐佐助CG概念BGM",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E9%A1%BB%E4%BD%90%E8%83%BD%E4%B9%8E%E5%AE%87%E6%99%BA%E6%B3%A2%E4%BD%90%E5%8A%A9+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "须佐能乎宇智波佐助 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90270",
+   "form": "药师兜「仙人模式」",
+   "period": "2021-09",
+   "catalogQuery": "仙人模式药师兜 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%BB%99%E4%BA%BA%E6%A8%A1%E5%BC%8F%E8%8D%AF%E5%B8%88%E5%85%9C+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/177208154172425726"
+   },
+   "music": [
+    {
+     "id": "001uU2EG3uNnE6",
+     "title": "仙人兜CG概念BGM",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E4%BB%99%E4%BA%BA%E6%A8%A1%E5%BC%8F%E8%8D%AF%E5%B8%88%E5%85%9C+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "仙人模式药师兜 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "99177",
+   "form": "黑土「四代目土影」",
+   "period": "2021-11",
+   "catalogQuery": "四代目土影黑土 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%9B%9B%E4%BB%A3%E7%9B%AE%E5%9C%9F%E5%BD%B1%E9%BB%91%E5%9C%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/199267392835029607"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%9B%9B%E4%BB%A3%E7%9B%AE%E5%9C%9F%E5%BD%B1%E9%BB%91%E5%9C%9F+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "四代目土影黑土 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90084",
+   "form": "宇智波鼬「秽土转生」",
+   "period": "2022-01",
+   "catalogQuery": "宇智波鼬秽土转生 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%AE%87%E6%99%BA%E6%B3%A2%E9%BC%AC%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/227070295670784012"
+   },
+   "music": [
+    {
+     "id": "004E4PSV04AMfn",
+     "title": "秽土鼬概念BGM03",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "001uREBK13EhGc",
+     "title": "秽土鼬概念BGM02",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "001ZIw9n0b24vQ",
+     "title": "秽土鼬概念BGM01",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%AE%87%E6%99%BA%E6%B3%A2%E9%BC%AC%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "宇智波鼬秽土转生 火影手游 角色曲",
+   "officialVideoResults": 3
+  },
+  {
+   "id": "90181",
+   "form": "奇拉比「忍界大战」",
+   "period": "2022-03",
+   "catalogQuery": "忍界大战奇拉比 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%BF%8D%E7%95%8C%E5%A4%A7%E6%88%98%E5%A5%87%E6%8B%89%E6%AF%94+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/243169718666530084"
+   },
+   "music": [
+    {
+     "id": "002Xo8gY05cU8z",
+     "title": "忍战奇拉比CG概念BGM",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%BF%8D%E7%95%8C%E5%A4%A7%E6%88%98%E5%A5%87%E6%8B%89%E6%AF%94+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "忍界大战奇拉比 火影手游 角色曲",
+   "officialVideoResults": 3
+  },
+  {
+   "id": "90102",
+   "form": "千手柱间「秽土转生」",
+   "period": "2022-05",
+   "catalogQuery": "千手柱间秽土转生 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%8D%83%E6%89%8B%E6%9F%B1%E9%97%B4%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/272107860458999791"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%8D%83%E6%89%8B%E6%9F%B1%E9%97%B4%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "千手柱间秽土转生 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90324",
+   "form": "波风水门「青年」",
+   "period": "2022-07",
+   "catalogQuery": "青年波风水门 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E9%9D%92%E5%B9%B4%E6%B3%A2%E9%A3%8E%E6%B0%B4%E9%97%A8+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/302608470606088066"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E9%9D%92%E5%B9%B4%E6%B3%A2%E9%A3%8E%E6%B0%B4%E9%97%A8+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "青年波风水门 火影手游 角色曲",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90114",
+   "form": "宇智波带土「忍界大战」",
+   "period": "2022-09",
+   "catalogQuery": "忍界大战宇智波带土 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%BF%8D%E7%95%8C%E5%A4%A7%E6%88%98%E5%AE%87%E6%99%BA%E6%B3%A2%E5%B8%A6%E5%9C%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/317033631480548146"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%BF%8D%E7%95%8C%E5%A4%A7%E6%88%98%E5%AE%87%E6%99%BA%E6%B3%A2%E5%B8%A6%E5%9C%9F+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "忍界大战宇智波带土 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "99091",
+   "form": "达鲁伊「五代目雷影」",
+   "period": "2022-11",
+   "catalogQuery": "五代目雷影达鲁伊 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%BA%94%E4%BB%A3%E7%9B%AE%E9%9B%B7%E5%BD%B1%E8%BE%BE%E9%B2%81%E4%BC%8A+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/335167547370376434"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E4%BA%94%E4%BB%A3%E7%9B%AE%E9%9B%B7%E5%BD%B1%E8%BE%BE%E9%B2%81%E4%BC%8A+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "五代目雷影达鲁伊 火影手游 角色曲",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90245",
+   "form": "迈特凯「死门」",
+   "period": "2023-01",
+   "catalogQuery": "死门迈特凯 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E6%AD%BB%E9%97%A8%E8%BF%88%E7%89%B9%E5%87%AF+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/349777242324207126"
+   },
+   "music": [
+    {
+     "id": "001kMaMD29DC6g",
+     "title": "夜凯概念CG BGM01",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "001HmCVc0CjadH",
+     "title": "夜凯概念CG BGM02",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E6%AD%BB%E9%97%A8%E8%BF%88%E7%89%B9%E5%87%AF+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "死门迈特凯 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90326",
+   "form": "艾「青年」",
+   "period": "2023-03",
+   "catalogQuery": "青年艾 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E9%9D%92%E5%B9%B4%E8%89%BE+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 37,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/380370296416240880"
+   },
+   "music": [
+    {
+     "id": "002Wfmdr0IpjE9",
+     "title": "青年艾招募CG BGM",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E9%9D%92%E5%B9%B4%E8%89%BE%E8%83%8C%E6%99%AF%E9%9F%B3%E4%B9%90+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8",
+   "videoTerm": "青年艾背景音乐 火影忍者手游",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90312",
+   "form": "漩涡鸣人「九喇嘛连结」",
+   "period": "2023-05",
+   "catalogQuery": "九喇嘛连结漩涡鸣人 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%B9%9D%E5%96%87%E5%98%9B%E8%BF%9E%E7%BB%93%E6%BC%A9%E6%B6%A1%E9%B8%A3%E4%BA%BA+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/481583868797783146"
+   },
+   "music": [
+    {
+     "id": "002k2YS20UUgGp",
+     "title": "羁绊连结（鸣人九喇嘛连结角色曲）",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "000SFXDx3lIM7J",
+     "title": "鸣人九喇嘛连结招募CG BGM",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "BV1K94y1Y7Utp4",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E4%B9%9D%E5%96%87%E5%98%9B%E8%BF%9E%E7%BB%93%E6%BC%A9%E6%B6%A1%E9%B8%A3%E4%BA%BA+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "九喇嘛连结漩涡鸣人 火影手游 角色曲",
+   "officialVideoResults": 2
+  },
+  {
+   "id": "90294",
+   "form": "长门「青年」",
+   "period": "2023-07",
+   "catalogQuery": "青年长门 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E9%9D%92%E5%B9%B4%E9%95%BF%E9%97%A8+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 36,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/425022230217360653"
+   },
+   "music": [
+    {
+     "id": "BV1K94y1Y7Utp3",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E9%9D%92%E5%B9%B4%E9%95%BF%E9%97%A8+%E9%AB%98%E6%8B%9BA+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8",
+   "videoTerm": "青年长门 高招A 火影忍者手游",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90401",
+   "form": "春野樱「忍界大战」",
+   "period": "2023-09",
+   "catalogQuery": "忍界大战春野樱 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%BF%8D%E7%95%8C%E5%A4%A7%E6%88%98%E6%98%A5%E9%87%8E%E6%A8%B1+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.bilibili.com/video/BV17j411m7bL/"
+   },
+   "music": [
+    {
+     "id": "BV1K94y1Y7Utp2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%BF%8D%E6%88%98%E6%A8%B1%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "忍战樱招募动画",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "99079",
+   "form": "长十郎「六代目水影」",
+   "period": "2023-11",
+   "catalogQuery": "六代目水影长十郎 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%85%AD%E4%BB%A3%E7%9B%AE%E6%B0%B4%E5%BD%B1%E9%95%BF%E5%8D%81%E9%83%8E+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 1,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.bilibili.com/video/BV1vQ4y1J7kE/"
+   },
+   "music": [
+    {
+     "id": "BV1vQ4y1J7kEp2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E9%95%BF%E5%8D%81%E9%83%8E%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "长十郎招募动画",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90313",
+   "form": "宇智波佐助「永恒万花筒」",
+   "period": "2024-01",
+   "catalogQuery": "永恒万花筒宇智波佐助 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E6%B0%B8%E6%81%92%E4%B8%87%E8%8A%B1%E7%AD%92%E5%AE%87%E6%99%BA%E6%B3%A2%E4%BD%90%E5%8A%A9+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/482529067694818764"
+   },
+   "music": [
+    {
+     "id": "001lUlBn2peJHe",
+     "title": "永恒万花筒写轮眼佐助CG音乐",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "BV19c411r7gLp2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E6%B0%B8%E6%81%92%E4%BD%90%E5%8A%A9%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "永恒佐助招募动画",
+   "officialVideoResults": 2
+  },
+  {
+   "id": "90237",
+   "form": "日向宁次「忍界大战」",
+   "period": "2024-03",
+   "catalogQuery": "忍界大战日向宁次 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%BF%8D%E7%95%8C%E5%A4%A7%E6%88%98%E6%97%A5%E5%90%91%E5%AE%81%E6%AC%A1+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.bilibili.com/video/BV1sZ421y75i/"
+   },
+   "music": [
+    {
+     "id": "BV1sZ421y75ip2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%BF%8D%E6%88%98%E5%AE%81%E6%AC%A1%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "忍战宁次招募动画",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90421",
+   "form": "宇智波斑「秽土转生·解」",
+   "period": "2024-05",
+   "catalogQuery": "秽土转生·解宇智波斑 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F%C2%B7%E8%A7%A3%E5%AE%87%E6%99%BA%E6%B3%A2%E6%96%91+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/536487181741458231"
+   },
+   "music": [
+    {
+     "id": "001me6ul1R7Kti",
+     "title": "解斑CG BGM",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "0027n9ht0FI2Eo",
+     "title": "天束森罗-解斑主题曲",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "002a4N4e1FF4xq",
+     "title": "地解神逐-解斑主题曲",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F%C2%B7%E8%A7%A3%E5%AE%87%E6%99%BA%E6%B3%A2%E6%96%91+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "秽土转生·解宇智波斑 火影手游 角色曲",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "99101",
+   "form": "漩涡博人「桃式显现」",
+   "period": "2024-07",
+   "catalogQuery": "桃式显现漩涡博人 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E6%A1%83%E5%BC%8F%E6%98%BE%E7%8E%B0%E6%BC%A9%E6%B6%A1%E5%8D%9A%E4%BA%BA+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/555309176616650617"
+   },
+   "music": [
+    {
+     "id": "0048knjU2xFtcW",
+     "title": "博人桃式显现CG",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "BV1E1421r7Vdp2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E6%A1%83%E5%BC%8F%E6%98%BE%E7%8E%B0%E6%BC%A9%E6%B6%A1%E5%8D%9A%E4%BA%BA+%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8+%E8%A7%92%E8%89%B2%E6%9B%B2",
+   "videoTerm": "桃式显现漩涡博人 火影手游 角色曲",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90431",
+   "form": "艾「忍界大战」",
+   "period": "2024-09",
+   "catalogQuery": "忍界大战艾 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%BF%8D%E7%95%8C%E5%A4%A7%E6%88%98%E8%89%BE+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 1,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.bilibili.com/video/BV12i421r7is/"
+   },
+   "music": [],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%BF%8D%E6%88%98%E9%9B%B7%E5%BD%B1%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "忍战雷影招募动画",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90238",
+   "form": "李洛克「忍界大战」",
+   "period": "2024-11",
+   "catalogQuery": "忍界大战李洛克 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%BF%8D%E7%95%8C%E5%A4%A7%E6%88%98%E6%9D%8E%E6%B4%9B%E5%85%8B+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 1,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/594530991943454111"
+   },
+   "music": [
+    {
+     "id": "003p0Dr81KkHr7",
+     "title": "苍蓝之魂-忍界大战李洛克主题曲",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "BV1MVSiYyEAup2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%BF%8D%E6%88%98%E6%9D%8E%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "忍战李招募动画",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90244",
+   "form": "旗木卡卡西「须佐能乎」",
+   "period": "2025-01",
+   "catalogQuery": "须佐能乎旗木卡卡西 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E9%A1%BB%E4%BD%90%E8%83%BD%E4%B9%8E%E6%97%97%E6%9C%A8%E5%8D%A1%E5%8D%A1%E8%A5%BF+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/621235335552044540"
+   },
+   "music": [
+    {
+     "id": "BV13BCPY1EK7p1",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E9%A1%BB%E4%BD%90%E5%8D%A1%E5%8D%A1%E8%A5%BF%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "须佐卡卡西招募动画",
+   "officialVideoResults": 2
+  },
+  {
+   "id": "90322",
+   "form": "蝎「绯流琥」",
+   "period": "2025-03",
+   "catalogQuery": "绯流琥蝎 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E7%BB%AF%E6%B5%81%E7%90%A5%E8%9D%8E+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.bilibili.com/video/BV17CREYZEX1/"
+   },
+   "music": [
+    {
+     "id": "BV17CREYZEX1p2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E7%BB%AF%E6%B5%81%E7%90%A5%E8%9D%8E%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "绯流琥蝎招募动画",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90454",
+   "form": "自来也「传说中的三忍」",
+   "period": "2025-05",
+   "catalogQuery": "传说中的三忍自来也 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%BC%A0%E8%AF%B4%E4%B8%AD%E7%9A%84%E4%B8%89%E5%BF%8D%E8%87%AA%E6%9D%A5%E4%B9%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/661644071487406278"
+   },
+   "music": [
+    {
+     "id": "BV1ju5uzuEjQp2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E4%BC%A0%E8%AF%B4%E8%87%AA%E6%9D%A5%E4%B9%9F%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "传说自来也招募动画",
+   "officialVideoResults": 3
+  },
+  {
+   "id": "90249",
+   "form": "桃地再不斩「秽土转生」",
+   "period": "2025-07",
+   "catalogQuery": "桃地再不斩秽土转生 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E6%A1%83%E5%9C%B0%E5%86%8D%E4%B8%8D%E6%96%A9%E7%A7%BD%E5%9C%9F%E8%BD%AC%E7%94%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.bilibili.com/video/BV1imKdzJE8m/"
+   },
+   "music": [
+    {
+     "id": "BV1imKdzJE8mp2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E7%A7%BD%E5%9C%9F%E5%86%8D%E4%B8%8D%E6%96%A9%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "秽土再不斩招募动画",
+   "officialVideoResults": 3
+  },
+  {
+   "id": "90316",
+   "form": "波风水门「九喇嘛连结」",
+   "period": "2025-09",
+   "catalogQuery": "九喇嘛连结波风水门 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%B9%9D%E5%96%87%E5%98%9B%E8%BF%9E%E7%BB%93%E6%B3%A2%E9%A3%8E%E6%B0%B4%E9%97%A8+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/702620571136950385"
+   },
+   "music": [
+    {
+     "id": "BV1A6hqzzEBqp2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E4%B9%9D%E5%96%87%E5%98%9B%E6%B0%B4%E9%97%A8%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "九喇嘛水门招募动画",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "99103",
+   "form": "巳月「仙人模式」",
+   "period": "2025-11",
+   "catalogQuery": "仙人模式巳月 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%BB%99%E4%BA%BA%E6%A8%A1%E5%BC%8F%E5%B7%B3%E6%9C%88+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/735229972410532321"
+   },
+   "music": [
+    {
+     "id": "BV1wryWBUEdop2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E4%BB%99%E4%BA%BA%E5%B7%B3%E6%9C%88%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "仙人巳月招募动画",
+   "officialVideoResults": 3
+  },
+  {
+   "id": "90511",
+   "form": "宇智波带土「十尾人柱力」",
+   "period": "2026-01",
+   "catalogQuery": "十尾人柱力宇智波带土 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%8D%81%E5%B0%BE%E4%BA%BA%E6%9F%B1%E5%8A%9B%E5%AE%87%E6%99%BA%E6%B3%A2%E5%B8%A6%E5%9C%9F+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.bilibili.com/video/BV15zvYBBEQD/"
+   },
+   "music": [
+    {
+     "id": "002kf5T63ae67k",
+     "title": "现世",
+     "medium": "单曲",
+     "verified": true
+    },
+    {
+     "id": "000rrWFy3RWKYe",
+     "title": "立世",
+     "medium": "单曲",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%8D%81%E5%B0%BE%E5%B8%A6%E5%9C%9F%E5%AE%9A%E6%A0%BC%E5%8A%A8%E7%94%BB",
+   "videoTerm": "十尾带土定格动画",
+   "officialVideoResults": 4
+  },
+  {
+   "id": "90289",
+   "form": "迪达拉「晓创生」",
+   "period": "2026-03",
+   "catalogQuery": "晓创生迪达拉 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E6%99%93%E5%88%9B%E7%94%9F%E8%BF%AA%E8%BE%BE%E6%8B%89+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.bilibili.com/video/BV1jENczZEhU/"
+   },
+   "music": [
+    {
+     "id": "BV1jENczZEhUp2",
+     "title": "定格动画原声",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E6%99%93%E5%88%9B%E7%94%9F%E8%BF%AA%E8%BE%BE%E6%8B%89%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "晓创生迪达拉招募动画",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90523",
+   "form": "纲手「传说中的三忍」",
+   "period": "2026-05",
+   "catalogQuery": "传说中的三忍纲手 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E4%BC%A0%E8%AF%B4%E4%B8%AD%E7%9A%84%E4%B8%89%E5%BF%8D%E7%BA%B2%E6%89%8B+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/802461553025615064"
+   },
+   "music": [
+    {
+     "id": "000Pcnqf3SoYli",
+     "title": "咩!",
+     "medium": "单曲",
+     "verified": true
+    },
+    {
+     "id": "001GH5NC46kVRb",
+     "title": "哈!",
+     "medium": "单曲",
+     "verified": true
+    },
+    {
+     "id": "000Zu0at0VITzt",
+     "title": "咩! (纯享版)",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E4%BC%A0%E8%AF%B4%E7%BA%B2%E6%89%8B%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "传说纲手招募动画",
+   "officialVideoResults": 1
+  },
+  {
+   "id": "90495",
+   "form": "宇智波佐助「兄弟之战」",
+   "period": "2026-07",
+   "catalogQuery": "兄弟之战宇智波佐助 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E5%85%84%E5%BC%9F%E4%B9%8B%E6%88%98%E5%AE%87%E6%99%BA%E6%B3%A2%E4%BD%90%E5%8A%A9+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.bilibili.com/video/BV1axKZ6AEKs/"
+   },
+   "music": [
+    {
+     "id": "001Uftiu1WFflr",
+     "title": "I Lived to Defeat You",
+     "medium": "单曲",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E5%85%84%E5%BC%9F%E4%B9%8B%E6%88%98%E4%BD%90%E5%8A%A9%E5%AE%9A%E6%A0%BC%E5%8A%A8%E7%94%BB",
+   "videoTerm": "兄弟之战佐助定格动画",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90543",
+   "form": "宇智波鼬「晓·朱」",
+   "period": "2026-09",
+   "catalogQuery": "晓·朱宇智波鼬 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E6%99%93%C2%B7%E6%9C%B1%E5%AE%87%E6%99%BA%E6%B3%A2%E9%BC%AC+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.taptap.cn/moment/843934051881455345"
+   },
+   "music": [
+    {
+     "id": "002SKG612bYJEi",
+     "title": "黒き翼",
+     "medium": "单曲",
+     "verified": true
+    },
+    {
+     "id": "0034fp1U1zjanf",
+     "title": "幻の影",
+     "medium": "单曲",
+     "verified": true
+    },
+    {
+     "id": "003COYVE3RA6AX",
+     "title": "幻の影 (伴奏)",
+     "medium": "单曲",
+     "verified": false
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E6%99%93%E6%9C%B1%E9%BC%AC%E6%8B%9B%E5%8B%9F%E5%8A%A8%E7%94%BB",
+   "videoTerm": "晓朱鼬招募动画",
+   "officialVideoResults": 2
+  },
+  {
+   "id": "99104",
+   "form": "川木「楔二」",
+   "period": "2026-11",
+   "catalogQuery": "楔二川木 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E6%A5%94%E4%BA%8C%E5%B7%9D%E6%9C%A8+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": {
+    "status": "官方确认高招",
+    "url": "https://www.bilibili.com/video/BV1FRx76SEB7/"
+   },
+   "music": [
+    {
+     "id": "000PCQYK0j24iJ",
+     "title": "壳",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "004T3DvS16qgSb",
+     "title": "容器",
+     "medium": "单曲",
+     "verified": false
+    },
+    {
+     "id": "BV1FRx76SEB7p2",
+     "title": "定格动画原声合辑",
+     "medium": "动画原声",
+     "verified": true
+    }
+   ],
+   "videoSearch": "https://search.bilibili.com/all?keyword=%E6%A5%94%E4%BA%8C%E5%B7%9D%E6%9C%A8%E5%AE%9A%E6%A0%BC%E5%8A%A8%E7%94%BB",
+   "videoTerm": "楔二川木定格动画",
+   "officialVideoResults": 0
+  },
+  {
+   "id": "90013",
+   "form": "迈特凯",
+   "period": "2016-01 同期线索",
+   "catalogQuery": "迈特凯 火影忍者手游",
+   "catalogSearch": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w=%E8%BF%88%E7%89%B9%E5%87%AF+%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8&t=0&format=json&n=40",
+   "returned": 40,
+   "artistMatches": 0,
+   "recruitProof": null,
+   "music": []
+  }
+ ],
+ "deliveredFileEntryTests": [
+  {
+   "formId": "90511",
+   "beforePlayIframes": 0,
+   "seconds": [
+    7.41,
+    10.73
+   ],
+   "audioBytes": [
+    64831,
+    92716
+   ],
+   "duration": 323,
+   "afterEscIframes": 0,
+   "afterReturnIframes": 0
+  },
+  {
+   "formId": "90393",
+   "beforePlayIframes": 0,
+   "seconds": [
+    2.2,
+    5.51
+   ],
+   "audioBytes": [
+    30093,
+    69904
+   ],
+   "duration": 29.71,
+   "afterEscIframes": 1,
+   "afterReturnIframes": 0
+  }
+ ]
+}

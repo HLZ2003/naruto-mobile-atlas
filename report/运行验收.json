@@ -1,0 +1,991 @@
+{
+  "environment": {
+    "browser": "158.0.4370.45",
+    "platform": "win32",
+    "headed": true,
+    "viewportScreenshot": true
+  },
+  "wall": {
+    "cards": 461,
+    "protocol": "file:",
+    "width": 1440,
+    "height": 1000,
+    "heroLoaded": 461,
+    "firstRow": [
+      "漩涡鸣人",
+      "宇智波佐助",
+      "春野樱",
+      "旗木卡卡西",
+      "我爱罗",
+      "宇智波鼬"
+    ]
+  },
+  "ordinary": {
+    "id": "90001",
+    "rankForm": "基础形态",
+    "localMotion": "全身立绘 · 单幅 · 局部形变",
+    "initialIframes": 0,
+    "musicEmpty": "尚未核实可以准确归到「漩涡鸣人」的专属音乐。",
+    "searchMatches": 14
+  },
+  "siblingsAndBack": {
+    "nextId": "90312",
+    "directSibling": "90312",
+    "restoredId": "90001",
+    "scrollBefore": 0,
+    "scrollAfter": 0,
+    "search": "漩涡鸣人"
+  },
+  "filters": {
+    "sRank": 63,
+    "musicForms": 39,
+    "resetForms": 461,
+    "namedPlayableForms": 9
+  },
+  "idleAndReduce": {
+    "id": "90553",
+    "text": "游戏内待机 · 官方演示",
+    "width": 430,
+    "reduce": "true",
+    "animationCount": 0
+  },
+  "missingArt": {
+    "id": "90199",
+    "name": "次郎坊",
+    "retainsVideoSource": true
+  },
+  "clickedMusic": {
+    "id": "90511",
+    "title": "现世",
+    "beforePlayerCount": 0,
+    "frame": "https://player.bilibili.com/player.html?isOutside=true&aid=115807552018046&bvid=BV15zvYBBEQD&cid=35076050616&p=2&autoplay=1&muted=0&danmaku=0",
+    "samples": [
+      {
+        "t": 0,
+        "d": null,
+        "paused": true,
+        "bytes": 0,
+        "frames": 0
+      },
+      {
+        "t": 0,
+        "d": null,
+        "paused": true,
+        "bytes": 0,
+        "frames": 0
+      },
+      {
+        "t": 0.208776,
+        "d": 323,
+        "paused": false,
+        "bytes": 5108,
+        "frames": 11
+      },
+      {
+        "t": 0.967707,
+        "d": 323,
+        "paused": false,
+        "bytes": 11665,
+        "frames": 34
+      }
+    ]
+  },
+  "desktopErrors": [],
+  "touch": {
+    "viewport": [
+      390,
+      844
+    ],
+    "horizontalNext": "90003",
+    "verticalChange": 602.4000244140625,
+    "verticalSameId": true,
+    "widths": [
+      390,
+      390,
+      390,
+      390
+    ]
+  },
+  "networkFailure": {
+    "id": "90312",
+    "stage": "人物图像未载入\n可继续阅读形态档案",
+    "systemReduce": "true",
+    "factsRetained": true,
+    "musicAndVideoLinks": 23
+  },
+  "localDeform": {
+    "id": "90001",
+    "hairMovingPixels": 2370,
+    "chestMovingPixels": 6125,
+    "footMovingPixels": 0,
+    "thresholdRgb": 3
+  },
+  "deepReturn": {
+    "before": 5805.60009765625,
+    "after": 5805.60009765625,
+    "focusedId": "90425"
+  },
+  "sharedAudio": {
+    "title": "决斗场见-主场景BGM",
+    "secondsAndBytes": [
+      [
+        0.625894,
+        30.000998,
+        33739
+      ],
+      [
+        1.855827,
+        30.000998,
+        74106
+      ]
+    ],
+    "stoppedWhenEnteringForm": true,
+    "includedInCharacterCount": false
+  },
+  "extraCompleted": true,
+  "communityFinal": {
+    "forms": 25,
+    "rows": 25,
+    "samples": [
+      {
+        "id": "90102",
+        "part": 2,
+        "links": [
+          "https://www.bilibili.com/video/BV1sZ4y1678j/?p=2"
+        ]
+      },
+      {
+        "id": "90248",
+        "part": 3,
+        "links": [
+          "https://www.bilibili.com/video/BV1sZ4y1678j/?p=3"
+        ]
+      },
+      {
+        "id": "90378",
+        "part": 4,
+        "links": [
+          "https://www.bilibili.com/video/BV1sZ4y1678j/?p=4"
+        ]
+      }
+    ],
+    "officialMusicForms": 39,
+    "namedPlayableForms": 9,
+    "highRecruitForms": 42
+  },
+  "compactHeader": [
+    [
+      "closeView",
+      69.80000305175781,
+      true
+    ],
+    [
+      "barTitle",
+      58.25,
+      true
+    ],
+    [
+      "fullscreen",
+      29,
+      true
+    ],
+    [
+      "reduce",
+      93.80000305175781,
+      true
+    ]
+  ],
+  "finalDirectEntry": {
+    "fileProven": true,
+    "outputsEntryResolves": true,
+    "pageErrors": []
+  },
+  "nativeFullscreenAndLandscape": [
+    {
+      "size": [
+        667,
+        375
+      ],
+      "stage": {
+        "enabled": true,
+        "fs": false,
+        "w": 667,
+        "h": 375,
+        "title": "漩涡鸣人·自来也",
+        "form": "修行之旅",
+        "name": [
+          [
+            26.1,
+            86,
+            209.6,
+            125
+          ]
+        ],
+        "controls": {
+          "#closeView": [
+            26.7,
+            2.5,
+            106.8,
+            36.5,
+            true
+          ],
+          "#barTitle": [
+            290.2,
+            8,
+            361.8,
+            31,
+            true
+          ],
+          "#fullscreen": [
+            455,
+            2,
+            499.2,
+            37,
+            true
+          ],
+          "#reduce": [
+            517.2,
+            2.5,
+            625.3,
+            36.5,
+            true
+          ],
+          "#readDetail": [
+            182.5,
+            336,
+            248.6,
+            370,
+            true
+          ],
+          "#prev": [
+            457.3,
+            338,
+            487.3,
+            368,
+            true
+          ],
+          "#next": [
+            595.3,
+            338,
+            625.3,
+            368,
+            true
+          ]
+        },
+        "foot": 375,
+        "scroll": 0,
+        "focus": "closeView"
+      },
+      "full": {
+        "enabled": true,
+        "fs": true,
+        "w": 667,
+        "h": 375,
+        "title": "漩涡鸣人·自来也",
+        "form": "修行之旅",
+        "name": [
+          [
+            26.1,
+            86,
+            209.6,
+            125
+          ]
+        ],
+        "controls": {
+          "#closeView": [
+            26.7,
+            2.5,
+            106.8,
+            36.5,
+            true
+          ],
+          "#barTitle": [
+            290.2,
+            8,
+            361.8,
+            31,
+            true
+          ],
+          "#fullscreen": [
+            455,
+            2,
+            499.2,
+            37,
+            true
+          ],
+          "#reduce": [
+            517.2,
+            2.5,
+            625.3,
+            36.5,
+            true
+          ],
+          "#readDetail": [
+            182.5,
+            336,
+            248.6,
+            370,
+            true
+          ],
+          "#prev": [
+            457.3,
+            338,
+            487.3,
+            368,
+            true
+          ],
+          "#next": [
+            595.3,
+            338,
+            625.3,
+            368,
+            true
+          ]
+        },
+        "foot": 375,
+        "scroll": 0,
+        "focus": "fullscreen"
+      },
+      "notes": {
+        "enabled": true,
+        "fs": true,
+        "w": 667,
+        "h": 375,
+        "title": "漩涡鸣人·自来也",
+        "form": "修行之旅",
+        "name": [
+          [
+            26.1,
+            -249,
+            209.6,
+            -210
+          ]
+        ],
+        "controls": {
+          "#closeView": [
+            26.7,
+            2.5,
+            106.8,
+            36.5,
+            true
+          ],
+          "#toPortrait": [
+            298,
+            2.5,
+            354,
+            36.5,
+            true
+          ],
+          "#fullscreen": [
+            455,
+            2,
+            499.2,
+            37,
+            true
+          ],
+          "#reduce": [
+            517.2,
+            2.5,
+            625.3,
+            36.5,
+            true
+          ],
+          "#readDetail": [
+            182.5,
+            1,
+            248.6,
+            35,
+            false
+          ],
+          "#prev": [
+            457.3,
+            3,
+            487.3,
+            33,
+            false
+          ],
+          "#next": [
+            595.3,
+            3,
+            625.3,
+            33,
+            false
+          ]
+        },
+        "foot": 40,
+        "scroll": 335,
+        "focus": "readDetail"
+      },
+      "returned": {
+        "enabled": true,
+        "fs": true,
+        "w": 667,
+        "h": 375,
+        "title": "漩涡鸣人·自来也",
+        "form": "修行之旅",
+        "name": [
+          [
+            26.1,
+            86,
+            209.6,
+            125
+          ]
+        ],
+        "controls": {
+          "#closeView": [
+            26.7,
+            2.5,
+            106.8,
+            36.5,
+            true
+          ],
+          "#barTitle": [
+            290.2,
+            8,
+            361.8,
+            31,
+            true
+          ],
+          "#fullscreen": [
+            455,
+            2,
+            499.2,
+            37,
+            true
+          ],
+          "#reduce": [
+            517.2,
+            2.5,
+            625.3,
+            36.5,
+            true
+          ],
+          "#readDetail": [
+            182.5,
+            336,
+            248.6,
+            370,
+            true
+          ],
+          "#prev": [
+            457.3,
+            338,
+            487.3,
+            368,
+            true
+          ],
+          "#next": [
+            595.3,
+            338,
+            625.3,
+            368,
+            true
+          ]
+        },
+        "foot": 375,
+        "scroll": 0,
+        "focus": "closeView"
+      },
+      "wall": {
+        "id": "90537",
+        "q": "90537",
+        "fs": false
+      },
+      "error": []
+    },
+    {
+      "size": [
+        320,
+        640
+      ],
+      "stage": {
+        "enabled": true,
+        "fs": false,
+        "w": 320,
+        "h": 640,
+        "title": "漩涡鸣人·自来也",
+        "form": "修行之旅",
+        "name": [
+          [
+            19.2,
+            89.9,
+            244.6,
+            136.9
+          ]
+        ],
+        "controls": {
+          "#closeView": [
+            14,
+            8,
+            83.8,
+            39,
+            true
+          ],
+          "#barTitle": [
+            121.3,
+            14,
+            179.5,
+            33,
+            true
+          ],
+          "#fullscreen": [
+            188.5,
+            4.5,
+            203.2,
+            42.5,
+            true
+          ],
+          "#reduce": [
+            212.2,
+            8,
+            306,
+            39,
+            true
+          ],
+          "#readDetail": [
+            12,
+            608,
+            69.8,
+            631,
+            true
+          ],
+          "#prev": [
+            180,
+            595,
+            211,
+            626,
+            true
+          ],
+          "#next": [
+            277,
+            595,
+            308,
+            626,
+            true
+          ]
+        },
+        "foot": 640,
+        "scroll": 0,
+        "focus": "closeView"
+      },
+      "full": {
+        "enabled": true,
+        "fs": true,
+        "w": 320,
+        "h": 640,
+        "title": "漩涡鸣人·自来也",
+        "form": "修行之旅",
+        "name": [
+          [
+            19.2,
+            89.9,
+            244.6,
+            136.9
+          ]
+        ],
+        "controls": {
+          "#closeView": [
+            14,
+            8,
+            83.8,
+            39,
+            true
+          ],
+          "#barTitle": [
+            121.3,
+            14,
+            179.5,
+            33,
+            true
+          ],
+          "#fullscreen": [
+            188.5,
+            4.5,
+            203.2,
+            42.5,
+            true
+          ],
+          "#reduce": [
+            212.2,
+            8,
+            306,
+            39,
+            true
+          ],
+          "#readDetail": [
+            12,
+            608,
+            69.8,
+            631,
+            true
+          ],
+          "#prev": [
+            180,
+            595,
+            211,
+            626,
+            true
+          ],
+          "#next": [
+            277,
+            595,
+            308,
+            626,
+            true
+          ]
+        },
+        "foot": 640,
+        "scroll": 0,
+        "focus": "fullscreen"
+      },
+      "notes": {
+        "enabled": true,
+        "fs": true,
+        "w": 320,
+        "h": 640,
+        "title": "漩涡鸣人·自来也",
+        "form": "修行之旅",
+        "name": [
+          [
+            19.2,
+            -502.1,
+            244.6,
+            -455.1
+          ]
+        ],
+        "controls": {
+          "#closeView": [
+            14,
+            8,
+            83.8,
+            39,
+            true
+          ],
+          "#toPortrait": [
+            124.4,
+            7.5,
+            176.4,
+            39.5,
+            true
+          ],
+          "#fullscreen": [
+            188.5,
+            4.5,
+            203.2,
+            42.5,
+            true
+          ],
+          "#reduce": [
+            212.2,
+            8,
+            306,
+            39,
+            true
+          ],
+          "#readDetail": [
+            12,
+            16,
+            69.8,
+            39,
+            false
+          ],
+          "#prev": [
+            180,
+            3,
+            211,
+            34,
+            false
+          ],
+          "#next": [
+            277,
+            3,
+            308,
+            34,
+            false
+          ]
+        },
+        "foot": 48,
+        "scroll": 592,
+        "focus": "readDetail"
+      },
+      "returned": {
+        "enabled": true,
+        "fs": true,
+        "w": 320,
+        "h": 640,
+        "title": "漩涡鸣人·自来也",
+        "form": "修行之旅",
+        "name": [
+          [
+            19.2,
+            89.9,
+            244.6,
+            136.9
+          ]
+        ],
+        "controls": {
+          "#closeView": [
+            14,
+            8,
+            83.8,
+            39,
+            true
+          ],
+          "#barTitle": [
+            121.3,
+            14,
+            179.5,
+            33,
+            true
+          ],
+          "#fullscreen": [
+            188.5,
+            4.5,
+            203.2,
+            42.5,
+            true
+          ],
+          "#reduce": [
+            212.2,
+            8,
+            306,
+            39,
+            true
+          ],
+          "#readDetail": [
+            12,
+            608,
+            69.8,
+            631,
+            true
+          ],
+          "#prev": [
+            180,
+            595,
+            211,
+            626,
+            true
+          ],
+          "#next": [
+            277,
+            595,
+            308,
+            626,
+            true
+          ]
+        },
+        "foot": 640,
+        "scroll": 0,
+        "focus": "closeView"
+      },
+      "wall": {
+        "id": "90537",
+        "q": "90537",
+        "fs": false
+      },
+      "error": []
+    }
+  ],
+  "initialReducedMotionViewports": [
+    {
+      "reduced": "true",
+      "canvas": 0,
+      "viewName": "漩涡鸣人·自来也",
+      "stageLabel": "半身或局部立绘 · 单幅 · 静止",
+      "form": "修行之旅",
+      "docWidth": 320,
+      "viewerWidth": 320,
+      "viewerScrollWidth": 320,
+      "identity": {
+        "x": 19.1875,
+        "y": 92.671875,
+        "w": 275.1875,
+        "h": 42,
+        "right": 294.375,
+        "bottom": 134.671875
+      },
+      "formBox": {
+        "x": 19.1875,
+        "y": 140.671875,
+        "w": 275.1875,
+        "h": 19,
+        "right": 294.375,
+        "bottom": 159.671875
+      },
+      "foot": {
+        "x": 0,
+        "y": 581,
+        "w": 320,
+        "h": 59,
+        "right": 320,
+        "bottom": 640
+      },
+      "stage": {
+        "x": 0,
+        "y": 48,
+        "w": 320,
+        "h": 592,
+        "right": 320,
+        "bottom": 640
+      },
+      "currents": [],
+      "returnFocus": "90537",
+      "birthday": "https://naruto-official.com/news/01_1610",
+      "size": [
+        320,
+        640
+      ],
+      "errors": []
+    },
+    {
+      "reduced": "true",
+      "canvas": 0,
+      "viewName": "漩涡鸣人·自来也",
+      "stageLabel": "半身或局部立绘 · 单幅 · 静止",
+      "form": "修行之旅",
+      "docWidth": 390,
+      "viewerWidth": 390,
+      "viewerScrollWidth": 390,
+      "identity": {
+        "x": 23.390625,
+        "y": 100.828125,
+        "w": 335.390625,
+        "h": 42,
+        "right": 358.78125,
+        "bottom": 142.828125
+      },
+      "formBox": {
+        "x": 23.390625,
+        "y": 148.828125,
+        "w": 335.390625,
+        "h": 19,
+        "right": 358.78125,
+        "bottom": 167.828125
+      },
+      "foot": {
+        "x": 0,
+        "y": 785,
+        "w": 390,
+        "h": 59,
+        "right": 390,
+        "bottom": 844
+      },
+      "stage": {
+        "x": 0,
+        "y": 48,
+        "w": 390,
+        "h": 796,
+        "right": 390,
+        "bottom": 844
+      },
+      "currents": [],
+      "returnFocus": "90537",
+      "birthday": "https://naruto-official.com/news/01_1610",
+      "size": [
+        390,
+        844
+      ],
+      "errors": []
+    },
+    {
+      "reduced": "true",
+      "canvas": 0,
+      "viewName": "漩涡鸣人·自来也",
+      "stageLabel": "半身或局部立绘 · 单幅 · 静止",
+      "form": "修行之旅",
+      "docWidth": 667,
+      "viewerWidth": 667,
+      "viewerScrollWidth": 652,
+      "identity": {
+        "x": 32.59375,
+        "y": 128.390625,
+        "w": 280.359375,
+        "h": 46,
+        "right": 312.953125,
+        "bottom": 174.390625
+      },
+      "formBox": {
+        "x": 32.59375,
+        "y": 187.390625,
+        "w": 280.359375,
+        "h": 20,
+        "right": 312.953125,
+        "bottom": 207.390625
+      },
+      "foot": {
+        "x": 0,
+        "y": 443,
+        "w": 652,
+        "h": 70,
+        "right": 652,
+        "bottom": 513
+      },
+      "stage": {
+        "x": 0,
+        "y": 53,
+        "w": 652,
+        "h": 460,
+        "right": 652,
+        "bottom": 513
+      },
+      "currents": [],
+      "returnFocus": "90537",
+      "birthday": "https://naruto-official.com/news/01_1610",
+      "size": [
+        667,
+        375
+      ],
+      "errors": []
+    },
+    {
+      "reduced": "true",
+      "canvas": 0,
+      "viewName": "漩涡鸣人·自来也",
+      "stageLabel": "半身或局部立绘 · 单幅 · 静止",
+      "form": "修行之旅",
+      "docWidth": 1425,
+      "viewerWidth": 1425,
+      "viewerScrollWidth": 1410,
+      "identity": {
+        "x": 76.125,
+        "y": 205.578125,
+        "w": 493.5,
+        "h": 79.1875,
+        "right": 569.625,
+        "bottom": 284.765625
+      },
+      "formBox": {
+        "x": 76.125,
+        "y": 297.765625,
+        "w": 493.5,
+        "h": 29,
+        "right": 569.625,
+        "bottom": 326.765625
+      },
+      "foot": {
+        "x": 0,
+        "y": 830,
+        "w": 1410,
+        "h": 70,
+        "right": 1410,
+        "bottom": 900
+      },
+      "stage": {
+        "x": 0,
+        "y": 53,
+        "w": 1410,
+        "h": 847,
+        "right": 1410,
+        "bottom": 900
+      },
+      "currents": [],
+      "returnFocus": "90537",
+      "birthday": "https://naruto-official.com/news/01_1610",
+      "size": [
+        1440,
+        900
+      ],
+      "errors": []
+    }
+  ]
+}

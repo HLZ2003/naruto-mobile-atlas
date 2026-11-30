@@ -1,0 +1,779 @@
+{
+  "date": "2026-11-30T05:04:41.165429+08:00",
+  "entry": "../index.html",
+  "id": "90312",
+  "targetVID": "h35147swb98",
+  "operatingSystem": "Windows",
+  "browserOutput": "静音，只验证解码计数",
+  "route": [
+    "本地 index.html",
+    "奥义图集",
+    "搜索 90312",
+    "九喇嘛连结形态卡",
+    "奥义演示"
+  ],
+  "browser": "Microsoft Edge 158.0.4370.45",
+  "name": "漩涡鸣人",
+  "form": "九喇嘛连结",
+  "cover": {
+    "caption": "腾讯视频奥义封面 出处 ↗",
+    "source": "https://v.qq.com/x/page/h35147swb98.html",
+    "size": [
+      1280,
+      720
+    ]
+  },
+  "screenshot": "08-奥义图集与出处.png",
+  "framesBeforeClick": 0,
+  "embed": {
+    "requested": "https://v.qq.com/txp/iframe/player.html?vid=h35147swb98&autoplay=0",
+    "loaded": "https://v.qq.com/txp/iframe/player.html?vid=h35147swb98&autoplay=0",
+    "before": {
+      "elapsedSeconds": 0.0,
+      "title": "腾讯视频",
+      "label": "",
+      "media": []
+    },
+    "control": "txp_btn txp_btn_play play_btn_play",
+    "samples": [
+      {
+        "elapsedSeconds": 1.42,
+        "title": "腾讯视频",
+        "label": "播放\n00:00\n/\n00:00\n倍速",
+        "media": []
+      },
+      {
+        "elapsedSeconds": 1.87,
+        "title": "腾讯视频",
+        "label": "播放\n00:00\n/\n00:00\n倍速",
+        "media": []
+      },
+      {
+        "elapsedSeconds": 2.33,
+        "title": "腾讯视频",
+        "label": "播放\n00:00\n/\n00:00\n倍速",
+        "media": []
+      },
+      {
+        "elapsedSeconds": 3.08,
+        "title": "腾讯视频",
+        "label": "播放\n00:00\n/\n00:00\n腾讯视频播放\n倍速\n去腾讯视频，观看更高清",
+        "media": []
+      },
+      {
+        "elapsedSeconds": 3.54,
+        "title": "腾讯视频",
+        "label": "播放\n00:00\n/\n00:00\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 4.0,
+        "title": "腾讯视频",
+        "label": "播放\n00:00\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 0,
+            "duration": 6.082,
+            "paused": true,
+            "ended": false,
+            "ready": 1,
+            "width": 864,
+            "height": 486,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 4.56,
+        "title": "腾讯视频",
+        "label": "播放\n00:00\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 0,
+            "duration": 6.082,
+            "paused": true,
+            "ended": false,
+            "ready": 1,
+            "width": 864,
+            "height": 486,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 5.09,
+        "title": "腾讯视频",
+        "label": "播放\n00:00\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 0,
+            "duration": 6.082,
+            "paused": true,
+            "ended": false,
+            "ready": 1,
+            "width": 864,
+            "height": 486,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 5.55,
+        "title": "腾讯视频",
+        "label": "暂停\n00:00\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 0,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 4,
+            "audioDecodedBytes": 2771,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 6.0,
+        "title": "腾讯视频",
+        "label": "暂停\n00:00\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 0.033,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 6,
+            "audioDecodedBytes": 3328,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 6.46,
+        "title": "腾讯视频",
+        "label": "暂停\n00:00\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 0.493,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 17,
+            "audioDecodedBytes": 6124,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 6.92,
+        "title": "腾讯视频",
+        "label": "暂停\n00:00\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 0.948,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 28,
+            "audioDecodedBytes": 8575,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 7.38,
+        "title": "腾讯视频",
+        "label": "暂停\n00:01\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 1.407,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 40,
+            "audioDecodedBytes": 11282,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 7.83,
+        "title": "腾讯视频",
+        "label": "暂停\n00:01\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 1.863,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 51,
+            "audioDecodedBytes": 14029,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 8.29,
+        "title": "腾讯视频",
+        "label": "暂停\n00:02\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 2.321,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 63,
+            "audioDecodedBytes": 16703,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 8.75,
+        "title": "腾讯视频",
+        "label": "暂停\n00:02\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 2.776,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 74,
+            "audioDecodedBytes": 19402,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 9.2,
+        "title": "腾讯视频",
+        "label": "暂停\n00:03\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 3.231,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 85,
+            "audioDecodedBytes": 22052,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 9.66,
+        "title": "腾讯视频",
+        "label": "暂停\n00:03\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 3.688,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 97,
+            "audioDecodedBytes": 24496,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 10.11,
+        "title": "腾讯视频",
+        "label": "暂停\n00:04\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 4.142,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 108,
+            "audioDecodedBytes": 27218,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 10.57,
+        "title": "腾讯视频",
+        "label": "暂停\n00:04\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 4.6,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 120,
+            "audioDecodedBytes": 30112,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 11.03,
+        "title": "腾讯视频",
+        "label": "暂停\n00:05\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 5.231,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 131,
+            "audioDecodedBytes": 33769,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 11.68,
+        "title": "腾讯视频",
+        "label": "暂停\n00:05\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 5.714,
+            "duration": 6.082,
+            "paused": false,
+            "ended": false,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 148,
+            "audioDecodedBytes": 36395,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      },
+      {
+        "elapsedSeconds": 12.14,
+        "title": "腾讯视频",
+        "label": "暂停\n00:00\n/\n00:06\n腾讯视频播放\n480P\n倍速\n去腾讯视频，观看更高清",
+        "media": [
+          {
+            "time": 6.082,
+            "duration": 6.082,
+            "paused": true,
+            "ended": true,
+            "ready": 4,
+            "width": 864,
+            "height": 486,
+            "frames": 152,
+            "audioDecodedBytes": 36527,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          },
+          {
+            "time": 0,
+            "duration": null,
+            "paused": true,
+            "ended": false,
+            "ready": 0,
+            "width": 0,
+            "height": 0,
+            "frames": 0,
+            "audioDecodedBytes": 0,
+            "err": null,
+            "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+          }
+        ]
+      }
+    ],
+    "positiveTargetProgress": true
+  },
+  "screenshotCaption": "腾讯视频奥义封面 出处 ↗",
+  "selectedPositiveSamples": {
+    "embed": [
+      {
+        "observed": 6.46,
+        "pageTitle": "腾讯视频",
+        "time": 0.493,
+        "duration": 6.082,
+        "frames": 17,
+        "audioDecodedBytes": 6124,
+        "width": 864,
+        "height": 486,
+        "ended": false,
+        "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+      },
+      {
+        "observed": 9.2,
+        "pageTitle": "腾讯视频",
+        "time": 3.231,
+        "duration": 6.082,
+        "frames": 85,
+        "audioDecodedBytes": 22052,
+        "width": 864,
+        "height": 486,
+        "ended": false,
+        "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+      },
+      {
+        "observed": 12.14,
+        "pageTitle": "腾讯视频",
+        "time": 6.082,
+        "duration": 6.082,
+        "frames": 152,
+        "audioDecodedBytes": 36527,
+        "width": 864,
+        "height": 486,
+        "ended": true,
+        "ancestors": "/txp_videos_container/txp_player _mod_thumbplayer_container_/mod_player_section txp_player_inframe"
+      }
+    ],
+    "external": [
+      {
+        "observed": 6.64,
+        "pageTitle": "漩涡鸣人「九喇嘛连结」奥义图_高清1080P在线观看平台_腾讯视频",
+        "time": 0.293,
+        "duration": 6.082,
+        "frames": 11,
+        "audioDecodedBytes": 5157,
+        "width": 864,
+        "height": 486,
+        "ended": false,
+        "ancestors": "/txp_videos_container/up-host/main-player-container"
+      },
+      {
+        "observed": 9.52,
+        "pageTitle": "漩涡鸣人「九喇嘛连结」奥义图_高清1080P在线观看平台_腾讯视频",
+        "time": 3.692,
+        "duration": 6.082,
+        "frames": 96,
+        "audioDecodedBytes": 24741,
+        "width": 864,
+        "height": 486,
+        "ended": false,
+        "ancestors": "/txp_videos_container/up-host/main-player-container"
+      },
+      {
+        "observed": 11.52,
+        "pageTitle": "漩涡鸣人「九喇嘛连结」奥义图_高清1080P在线观看平台_腾讯视频",
+        "time": 5.357,
+        "duration": 6.082,
+        "frames": 138,
+        "audioDecodedBytes": 34536,
+        "width": 864,
+        "height": 486,
+        "ended": false,
+        "ancestors": "/txp_videos_container/up-host/main-player-container"
+      }
+    ]
+  },
+  "externalOfficialPageIndependentVisit": {
+    "url": "https://v.qq.com/x/page/h35147swb98.html",
+    "clickedHref": "https://v.qq.com/x/page/h35147swb98.html",
+    "positiveTargetProgress": true,
+    "notes": "经站内同一奥义链接另开腾讯视频，采样在同一类型、标题、时长和分辨率的正文媒体内截断，忽略片尾平台接播。"
+  },
+  "scope": "当前形态 90312 原生 file:// 入站，桌面 Microsoft Edge 浏览器真实指针单击。区分广告 video 与正片时间及已解码帧数。仅记录此 VID。"
+}

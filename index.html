@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light"><meta name="theme-color" content="#11110f">
+  <title>忍者图鉴 · 放映厅｜腾讯魔方《火影忍者》手游</title>
+  <link rel="icon" href="ui/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="ui/site.css">
+  <link rel="preload" as="image" href="media/reel/90312-poster.jpg">
+  <link rel="stylesheet" href="ui/record-room.css"><link rel="stylesheet" href="ui/print-motion.css"><link rel="stylesheet" href="ui/rotary.css">
+  <link rel="stylesheet" href="ui/cinema.css"><link rel="stylesheet" href="ui/cast-wall.css"><link rel="stylesheet" href="ui/screening-room.css">
+  <link rel="stylesheet" href="ui/program-editor.css"><link rel="stylesheet" href="ui/ultimate-gallery.css"><link rel="stylesheet" href="ui/sound-library.css">
+  <script defer src="data/roster.js"></script><script defer src="data/art.js"></script><script defer src="data/music.js"></script>
+  <script defer src="data/recruit.js"></script><script defer src="data/community.js"></script><script defer src="data/cg-local.js"></script><script defer src="data/cg-visual.js"></script>
+  <script defer src="data/featured-catalog.js"></script><script defer src="ui/program-editor.js"></script><script defer src="ui/ultimate-gallery.js"></script><script defer src="ui/sound-library.js"></script>
+  <script defer src="ui/motion.js"></script><script defer src="ui/record-room.js"></script><script defer src="ui/rotary.js"></script><script defer src="ui/site.js"></script><script defer src="ui/print-motion.js"></script>
+  <script defer src="ui/cast-wall.js"></script><script defer src="ui/screening-room.js"></script>
+</head>
+<body>
+  <a href="#archive" class="skip">跳到忍者名录</a>
+  <header class="mast"><div class="wrap mastInner">
+    <a class="brand" href="#top" aria-label="忍者图鉴首页"><img src="ui/mark.svg" alt=""><span><b>忍者图鉴</b><small class="brandEn" lang="en">NARUTO MOBILE ARCHIVE</small><small class="brandCn">腾讯魔方 · 火影手游</small></span></a>
+    <nav class="globalNav" aria-label="浏览方式"><button data-nav="all" aria-current="page" aria-label="忍者名录"><span class="navLong">忍者名录</span><span class="navShort">名录</span></button><button data-nav="art" aria-label="奥义图集"><span class="navLong">奥义图集</span><span class="navShort">奥义</span></button><button data-nav="music" aria-label="角色音乐"><span class="navLong">角色音乐</span><span class="navShort">音乐</span></button></nav>
+    <span class="edition">腾讯魔方工作室 · 火影忍者手游</span><button class="homeMotion" id="homeMotion" aria-pressed="false">暂停动效</button><button class="help plain" id="aboutButton" aria-label="图鉴说明" title="图鉴说明"><i data-icon="info"></i></button>
+  </div></header>
+  <main class="wrap" id="top">
+    <section class="hero" aria-label="卷首选录">
+      <div class="heroArt" id="heroArt" aria-hidden="true"></div>
+      <div class="heroContent">
+        <div class="coverMeta"><span class="coverRank" id="heroRank"></span><span>卷首选映</span><span class="coverID" id="heroID"></span></div>
+        <h1 id="heroName">漩涡鸣人</h1><p class="coverRoman" id="heroRoman" lang="en"></p><p id="heroForm"></p>
+        <p class="heroDesc" id="heroDesc"></p>
+        <div class="heroActions"><button class="cta" id="heroOpen">进入忍者档案 <i data-icon="next"></i></button><button id="heroListen" class="heroListen"><span aria-hidden="true">▶</span> 听 CG 原声</button></div>
+      </div>
+      <div class="heroPager"><button id="featPrev" class="circle" aria-label="上一位卷首忍者"><i data-icon="prev"></i></button><span id="heroCounter" class="coverCounter"></span><button id="featNext" class="circle" aria-label="下一位卷首忍者"><i data-icon="next"></i></button></div>
+    </section>
+    <nav class="reelShelf" aria-label="选择卷首忍者"><div id="heroDots" class="coverChoices"></div><button type="button" class="editFeature" id="editFeature" aria-haspopup="dialog" aria-controls="programEditor"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h16m-4-4 4 4-4 4M21 17H5m4-4-4 4 4 4"/></svg><span>更换卷首</span></button></nav>
+    <p id="programNotice" role="status" hidden>卷首已更新。当前浏览器未允许本地保存，刷新后须重新选择。</p>
+    <section class="archive" aria-labelledby="archiveTitle" id="archive">
+      <div class="archiveHead"><div class="headingBox"><span class="over paperOver"><span class="paint"></span>SHINOBI INDEX</span><div class="titleRow"><h2 id="archiveTitle">忍者名录</h2><span id="totalForms" class="tally"></span></div></div>
+      <label class="search"><i data-icon="search"></i><input id="search" type="search" autocomplete="off" placeholder="搜索忍者、形态或编号" aria-label="搜索忍者、形态或编号"><kbd aria-hidden="true">/</kbd></label></div>
+      <div class="tools"><div class="ranks" id="ranks" role="group" aria-label="按忍者等级筛选"></div><div class="selectBox"><i data-icon="tune"></i><select id="media" aria-label="按收录资料筛选"><option value="all">全部资料</option><option value="art">有奥义画面</option><option value="music">有形态音乐</option><option value="recruit">有高招依据</option></select><i data-icon="down"></i></div></div>
+      <details id="sharedMusic" class="sharedMusic" hidden><summary>游戏共用配乐 ·《决斗场见-主场景BGM》</summary><p>发行艺人为「火影忍者手游」。这首主场景音乐单独收录，角色音乐的形态数只统计下方名录。</p><div class="mediaActions"><button class="lineButton" id="scenePlay">播放 30 秒官方试听</button><a class="external" href="https://music.apple.com/us/album/1706158726?i=1706158730" target="_blank" rel="noopener noreferrer">Apple Music 发行页 ↗</a></div><div id="scenePlayer" class="embed"></div></details>
+      <p class="resultLine" id="resultLine" role="status" aria-live="polite"></p>
+      <div class="cardGrid" id="cards"></div><div id="noResults" hidden class="noResults"><h3>没有找到相符的忍者</h3><p>可用姓名的一部分、形态名或图鉴编号查找。</p><button id="reset" class="lineButton">清除筛选</button></div>
+    </section>
+    <section id="ultimateGallery" hidden aria-label="奥义图集"></section>
+    <section id="soundLibrary" hidden aria-label="角色音乐"></section>
+  </main>
+  <footer class="foot wrap"><span>腾讯魔方工作室《火影忍者》手游 · 国服资料图鉴</span><a href="#top" id="pageTop">回到页首 ↑</a></footer>
+  <dialog id="programEditor" class="programEditor" aria-labelledby="programTitle">
+    <div class="peTop"><div><span class="peOver" lang="en">FEATURED LINEUP</span><h2 id="programTitle">编排卷首</h2></div><button type="button" id="programClose" class="peClose" aria-label="取消并关闭">×</button></div>
+    <div class="peSeats" id="programSeats" role="group" aria-label="选择要替换的展位"></div>
+    <div class="peTools"><div class="peTabs" id="programTabs" role="group" aria-label="候选等级"></div><label class="peSearch"><i data-icon="search"></i><input type="search" id="programSearch" aria-label="检索卷首候选" placeholder="姓名、形态或编号" autocomplete="off"></label></div>
+    <div class="peStatus"><label class="peFilmFilter"><input type="checkbox" id="programCgOnly"><span>只看有 CG 的</span></label><span id="programHint"></span><span id="programCount" role="status"></span></div>
+    <div class="peBrowse">
+      <div class="peScrolled" id="programScroll"><div id="programOptions" class="peOptions" role="group" aria-label="候选忍者"></div><div id="programEmpty" hidden><span id="programEmptyText">没有匹配的候选形态。</span><button type="button" id="programClear">清空筛选</button></div></div>
+      <aside class="peMonitor" id="programPreview" aria-label="当前展位预览">
+        <div class="peMonitorFrame" id="programFrame"></div>
+        <div class="peMonitorCopy"><span class="peMonitorKind" id="programKind"></span><h3 id="programActor"></h3><p id="programCut"></p><a id="programSource" target="_blank" rel="noopener noreferrer">原片出处 ↗</a> <a id="programResearch" hidden target="_blank" rel="noopener noreferrer">寻片记录 ↗</a></div>
+      </aside>
+    </div>
+    <div id="programEvidence" class="peEvidence" hidden></div>
+    <div class="peFooter"><button type="button" id="programDefault" class="peReset">恢复初始阵容</button><span id="programChanges" role="status"></span><button type="button" id="programSave" class="peSave">保存并展示 <span aria-hidden="true">↗</span></button></div>
+  </dialog>
+  <dialog class="viewer" id="viewer" aria-labelledby="viewName"><div class="viewerScroll" id="viewerScroll">
+    <div class="viewBar"><button id="closeView" class="backButton"><i data-icon="back"></i>返回名录</button><span class="viewBarTitle" id="barTitle">忍者档案</span><button class="toPortrait" id="toPortrait" hidden>回到立绘</button><div class="viewTools"><button id="fullscreen" aria-label="切换浏览器全屏" title="切换浏览器全屏">⛶ <span>全屏</span></button><button id="reduce" class="reduceButton" aria-pressed="false"></button></div></div>
+    <section class="stage" id="stage" aria-label="人物立绘与横向切换">
+      <div class="stagePaper" aria-hidden="true"></div><div class="stageRing" aria-hidden="true"></div>
+      <button class="wing leftWing" id="leftWing" aria-label="上一个忍者"></button><button class="wing rightWing" id="rightWing" aria-label="下一个忍者"></button>
+      <div class="mainArt" id="mainArt"></div>
+      <div class="identity"><span class="over heroOver" id="viewNumber"></span><h2 id="viewName"></h2><div id="viewForm" class="viewForm"></div></div>
+      <div class="stageFoot"><div class="footTools"><span class="typeChip" id="artType"></span><button class="readButton" id="readDetail">读档案 <i data-icon="down"></i></button></div><div class="stepper"><button id="prev" class="circle" aria-label="上一个形态"><i data-icon="prev"></i></button><span id="position" class="mono"></span><button id="next" class="circle" aria-label="下一个形态"><i data-icon="next"></i></button></div></div>
+    </section>
+    <div class="dossier" id="dossier"><div class="detailGrid">
+      <aside><div class="asideInner"><span class="over paperOver"><span class="paint"></span>FIELD NOTES</span><h2>忍者手记</h2><label for="sibling">同名形态</label><select id="sibling"></select><a id="sourceRole" target="_blank" rel="noopener noreferrer" class="external">腾讯忍者图鉴 ↗</a><nav class="fileFolioNav" aria-label="档案章节"><button data-folio="facts">形态档案</button><button data-folio="artInfo">奥义与演出</button><button data-folio="musicInfo">角色音乐</button></nav></div></aside>
+      <div class="sections"><section id="factSection" class="folio"><h3>形态档案</h3><div id="facts"></div></section><section class="folio"><h3>奥义与演出</h3><div id="artInfo"></div></section><section class="folio"><h3>角色音乐</h3><div id="musicInfo"></div></section></div>
+    </div></div>
+  </div></dialog>
+  <dialog class="about" id="about" aria-labelledby="aboutTitle"><button class="aboutClose" id="closeAbout" aria-label="关闭说明"><i data-icon="close"></i></button><span class="over paperOver">ABOUT THE ARCHIVE</span><h2 id="aboutTitle">图鉴说明</h2><p>这本非官方图鉴收录腾讯魔方工作室《火影忍者》手游国服公开登记的忍者形态。同名忍者按官网独立编号分册，时装归入所属形态。</p><p>“本地 CG 原声”中的音频和影片随站点提供。下载完整图鉴后可离线播放这些片段。头像、立绘及标为“点播”的来源播放器通常需要联网。每段本地录音都列有对应形态、版本及原片出处。</p><p>在卷首下方选择“更换卷首”，可把候选形态编入四个展位。勾选“只看有 CG 的”可按等级、姓名挑片，点击形态可先静音试看。保存的阵容会在本机同一浏览器、同一入口保留。上方导航可进入奥义图集和角色音乐馆。</p><p>用左右方向键或在立绘上横划切换形态，向上滑动可继续读档案。按 Esc 返回原选项。首页右上角可暂停卷首镜头和页面动效，也可在档案里切换减少动态。</p><a class="external" href="report/高招招募CG核验.html" target="_blank">高招招募 CG 与寻片记录 ↗</a>　<a class="external" href="report/卷首与双馆核验.html" target="_blank">卷首展位与双馆核验 ↗</a>　<a class="external" href="report/放映厅设计与实测.html" target="_blank">放映厅设计与实测 ↗</a>　<a class="external" href="report/CG与动效更新.html" target="_blank">本地 CG 音源与覆盖 ↗</a>　<a class="external" href="report/验收与覆盖.html" target="_blank">全图鉴覆盖核验 ↗</a></dialog>
+  <noscript>请在浏览器中启用 JavaScript 以浏览忍者图鉴。</noscript>
+</body></html>

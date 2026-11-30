@@ -1,0 +1,140 @@
+/* The dark field and the picture share one surface. Credits stay above the optical gate. */
+.hero.reel-hero {
+  --reel-black:#0a0b0d;
+  --reel-x:0px;
+  --reel-y:0px;
+  --reel-depth:0px;
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:var(--reel-black);
+  touch-action:pan-y pinch-zoom;
+}
+.hero.reel-hero::before {display:none}
+.reel-hero #heroArt {opacity:0;pointer-events:none}
+.reel-stage {
+  position:absolute;
+  z-index:0;
+  inset:0 0 0 36%;
+  isolation:isolate;
+  overflow:hidden;
+  pointer-events:none;
+  user-select:none;
+  background:var(--reel-black);
+}
+.reel-stage::after {
+  content:"";
+  position:absolute;
+  z-index:3;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(90deg,var(--reel-black) 0%,rgba(10,11,13,.6) 9%,rgba(10,11,13,.09) 25%,transparent 43%),
+    linear-gradient(0deg,rgba(8,10,13,.49),transparent 23%,transparent 82%,rgba(8,10,13,.15));
+}
+.reel-shot,.reel-screen,.reel-figure,.reel-field {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+}
+.reel-shot {isolation:isolate;background:var(--reel-black);transform-origin:62% 49%}
+.reel-screen {
+  object-fit:cover;
+  object-position:50% 50%;
+  transform:translate(calc(var(--reel-x) * -.26),calc(var(--reel-depth) * .45 + var(--reel-y) * -.26)) scale(1.025);
+  filter:saturate(.96) contrast(1.045) brightness(.97);
+}
+.reel-shot[data-form="90312"] .reel-screen {object-position:52% 48%}
+.reel-shot[data-form="90097"] .reel-screen {object-position:50% 46%}
+.reel-footage {z-index:2;opacity:0;transition:opacity 150ms linear}
+.reel-live .reel-footage {opacity:1}
+.reel-poster {z-index:1}
+.reel-movie .reel-figure,.reel-movie .reel-field {z-index:0}
+.reel-field {
+  transform:translate(calc(var(--reel-x) * -.65),calc(var(--reel-y) * -.52 - var(--reel-depth) * .6)) scale(1.045);
+}
+.reel-field img {
+  position:absolute;
+  inset:0 auto 0 0;
+  width:240%;
+  height:103%;
+  object-fit:cover;
+  object-position:left center;
+  filter:saturate(.78) contrast(1.04) brightness(.57);
+  animation:reel-field-drift 11s ease-in-out infinite alternate;
+}
+.reel-field::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,transparent,rgba(10,11,13,.28) 64%,rgba(10,11,13,.67));
+}
+.reel-figure {
+  transform:translate(var(--reel-x),calc(var(--reel-y) + var(--reel-depth)));
+  overflow:visible;
+}
+.reel-figure img {
+  position:absolute;
+  width:77%;
+  height:124%;
+  bottom:-20%;
+  right:0;
+  object-fit:contain;
+  object-position:50% 0;
+  transform-origin:56% 40%;
+  animation:reel-figure-drift 9s ease-in-out infinite alternate;
+  filter:drop-shadow(-23px 13px 26px rgba(0,0,0,.38));
+}
+.reel-shot[data-form="90543"] .reel-figure img {right:6%;height:119%;bottom:-13%}
+.reel-shot[data-form="90316"] .reel-figure img {right:4%;height:117%;bottom:-10%}
+@keyframes reel-field-drift {from{transform:translateX(0) scale(1)}to{transform:translateX(-1.65%) scale(1.025)}}
+@keyframes reel-figure-drift {from{transform:translate(-5px,2px) scale(.99)}to{transform:translate(4px,-3px) scale(1.025)}}
+.reel-hero[data-reel-paused="true"] .reel-figure img,
+.reel-hero[data-reel-paused="true"] .reel-field img {animation-play-state:paused}
+.reel-hero .heroContent,.reel-hero .heroPager {z-index:4}
+.reel-credit {
+  position:absolute;
+  z-index:5;
+  bottom:clamp(22px,4.1vh,40px);
+  right:calc(clamp(18px,4.6vw,84px) + 160px);
+  display:flex;
+  gap:10px;
+  align-items:center;
+  line-height:1;
+}
+.reel-credit a {
+  color:#f4f0e6;
+  background:rgba(12,13,14,.69);
+  box-shadow:0 0 0 1px #f4efe821 inset;
+}
+.reel-credit a {
+  display:inline-flex;
+  align-items:center;
+  min-height:30px;
+  padding:0 9px;
+  text-decoration:none;
+  font-size:11px;
+  letter-spacing:.045em;
+}
+.reel-credit a:hover {background:#121417;color:white}
+.reel-credit a:focus-visible {outline:2px solid #f5d482;outline-offset:3px}
+.reel-unavailable {position:absolute;right:17%;top:48%;font-size:14px;color:#bcb8af}
+.reel-poster-only .reel-field img {width:100%;height:100%;object-position:center;filter:brightness(.9);animation:none}
+.reel-poster-only .reel-unavailable {display:none}
+.reel-face-only .reel-figure img {width:min(46%,360px);height:68%;bottom:10%;right:16%;object-fit:contain;object-position:center;animation:none}
+@media(max-width:700px){
+  .reel-stage {inset:0 0 auto;height:65%}
+  .reel-stage::after {
+    background:linear-gradient(0deg,var(--reel-black),rgba(10,11,13,.27) 21%,transparent 44%),
+      linear-gradient(90deg,rgba(10,11,13,.22),transparent 25%,transparent 78%,rgba(10,11,13,.07));
+  }
+  .reel-figure img {width:85%}
+  .reel-credit {top:12px;bottom:auto;left:16px;right:auto;gap:7px}
+  .reel-credit a {font-size:10px;padding:0 7px}
+}
+.reel-hero[data-reel-reduced="true"] :is(.reel-screen,.reel-field,.reel-figure) {transform:none}
+.reel-hero[data-reel-reduced="true"] :is(.reel-field img,.reel-figure img) {animation:none}
+.reel-hero[data-reel-reduced="true"] .reel-footage {transition:none}
+

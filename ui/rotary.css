@@ -1,0 +1,64 @@
+/* Catalogue transitions. Presentation layers are inert and removed on settle. */
+.viewer.rotary-enter::backdrop { background: rgba(18,20,15,.20); }
+.rotary-ticket, .rotary-return, .rotary-landing {
+  position: fixed; pointer-events: none; margin: 0;
+  box-sizing: border-box; transform-origin: 50% 50%;
+}
+.rotary-ticket {
+  z-index: 20002; transform-style: preserve-3d;
+  will-change: transform, opacity;
+}
+.rotary-ticket > .plate, .rotary-ticket > .rotary-hero-copy {
+  position: absolute; inset: 0; display: block; width: 100%; height: 100%;
+  min-height: 0; max-width: none; aspect-ratio: auto; margin: 0;
+  border-radius: 2px; overflow: hidden;
+}
+.rotary-ticket > .plate {
+  box-shadow: 0 9px 28px -13px #11150bcc;
+}
+.rotary-ticket > .rotary-hero-copy { isolation: isolate; }
+.rotary-ticket img { pointer-events: none; }
+.rotary-return {
+  inset: 0; z-index: 20001; background: #1e201a; overflow: hidden;
+}
+.rotary-return > .stage { position: absolute; margin: 0; min-height: 0; }
+.rotary-landing {
+  z-index: 20003; border: 2px solid #d2a654;
+  outline: 1px solid #372d1a; outline-offset: 2px; border-radius: 3px;
+  box-shadow: 0 0 0 5px #f2d38836;
+}
+.rotary-turn .mainArt .figure { animation: none; }
+.rotary-turn .mainArt .figure.ghost { visibility: hidden; }
+.rotary-field {
+  position: absolute; inset: 0; z-index: 1; overflow: hidden;
+  isolation: isolate; pointer-events: none; contain: layout paint;
+}
+.rotary-sprite {
+  position: absolute; z-index: 1; transform-origin: 50% 50%;
+  backface-visibility: hidden; will-change: transform, opacity;
+}
+.rotary-sprite img {
+  position: absolute; display: block; max-width: none; max-height: none;
+  object-fit: fill; pointer-events: none; user-select: none;
+}
+.rotary-ring {
+  position: absolute; z-index: 0; width: 100%; height: 125%;
+  left: 5%; bottom: -53%; border: 1px solid #e6c882;
+  border-radius: 50%; transform-origin: 50% 50%; pointer-events: none;
+  background: conic-gradient(from 35deg, transparent 0deg 49deg,#e9c57626 50deg 51deg,transparent 54deg 129deg,#f8e7b123 131deg 133deg,transparent 135deg 215deg,#e8c7791c 217deg 220deg,transparent 221deg);
+  box-shadow: 0 0 0 2px #1718113d, inset 0 0 0 12px #1316121a, inset 0 0 0 13px #deba6b55;
+}
+.rotary-sweep {
+  position: absolute; z-index: 2; top: -16%; bottom: -16%; left: 37%; width: 29%;
+  background: linear-gradient(90deg,transparent 4%,#0e100c0d 43%,#0b0e0b4a 73%,#dec28126 75%,transparent 77%);
+  will-change: transform, opacity;
+}
+.rotary-field[data-direction="prev"] .rotary-sweep {
+  background: linear-gradient(270deg,transparent 4%,#0e100c0d 43%,#0b0e0b4a 73%,#dec28126 75%,transparent 77%);
+}
+.noMotion :is(.rotary-field,.rotary-ticket,.rotary-return,.rotary-landing) { display: none; }
+@media (max-width: 720px), (max-height: 500px) {
+  .rotary-ring { height: 98%; left: 0; bottom: -37%; }
+  .rotary-sweep { width: 34%; left: 34%; }
+}
+.rotary-turn .identity { z-index: 2; }

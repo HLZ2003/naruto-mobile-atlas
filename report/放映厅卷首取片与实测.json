@@ -1,0 +1,665 @@
+{
+  "engine": "Windows Microsoft Edge",
+  "publicSources": {
+    "90312": {
+      "bv": "BV1FT411t71y",
+      "name": "漩涡鸣人「九喇嘛连结」",
+      "clips": [
+        [
+          12.18,
+          13.72
+        ],
+        [
+          20.74,
+          22.36
+        ],
+        [
+          26.64,
+          28.41
+        ],
+        [
+          10.45,
+          12.18
+        ]
+      ],
+      "speed": 1.2,
+      "poster": 12.72,
+      "bytes": 3382053,
+      "streams": [
+        "Duration: 00:00:07.42, start: 0.000000, bitrate: 3648 kb/s",
+        "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1280x720 [SAR 1:1 DAR 16:9], 3645 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+      ],
+      "source": "https://www.bilibili.com/video/BV1FT411t71y/?p=1",
+      "hasAudio": false
+    },
+    "90097": {
+      "bv": "BV1Qq4y1s7TB",
+      "name": "宇智波佐助「须佐能乎」",
+      "clips": [
+        [
+          7.35,
+          8.7
+        ],
+        [
+          10.93,
+          13.62
+        ],
+        [
+          15.63,
+          17.62
+        ],
+        [
+          5.52,
+          7.35
+        ]
+      ],
+      "speed": 1.12,
+      "poster": 7.91,
+      "bytes": 3015986,
+      "streams": [
+        "Duration: 00:00:08.21, start: 0.000000, bitrate: 2939 kb/s",
+        "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1460x640 [SAR 1:1 DAR 73:32], 2936 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+      ],
+      "source": "https://www.bilibili.com/video/BV1Qq4y1s7TB/?p=1",
+      "hasAudio": false
+    }
+  },
+  "publicQualityResponses": [
+    {
+      "id": "BV1FT411t71y",
+      "cid": 1128382223,
+      "rights": {
+        "bp": 0,
+        "elec": 0,
+        "download": 1,
+        "movie": 0,
+        "pay": 0,
+        "hd5": 1,
+        "no_reprint": 1,
+        "autoplay": 1,
+        "ugc_pay": 0,
+        "is_cooperation": 0,
+        "ugc_pay_preview": 0,
+        "no_background": 0,
+        "clean_mode": 0,
+        "is_stein_gate": 0,
+        "is_360": 0,
+        "no_share": 0,
+        "arc_pay": 0,
+        "free_watch": 0
+      },
+      "part": "我跟九喇嘛的最强组合，绝不会输给任何人！",
+      "uploader": "火影忍者手游情报君",
+      "play": [
+        {
+          "fnval": 16,
+          "requested": 64,
+          "code": 0,
+          "quality": 64,
+          "choices": [
+            112,
+            80,
+            64,
+            32,
+            16
+          ],
+          "video": [
+            {
+              "id": 32,
+              "width": 852,
+              "height": 480,
+              "codec": "avc1.64001F"
+            },
+            {
+              "id": 32,
+              "width": 852,
+              "height": 480,
+              "codec": "hev1.1.6.L120.90"
+            },
+            {
+              "id": 16,
+              "width": 640,
+              "height": 360,
+              "codec": "hev1.1.6.L120.90"
+            },
+            {
+              "id": 16,
+              "width": 640,
+              "height": 360,
+              "codec": "avc1.64001E"
+            }
+          ],
+          "durl": 0,
+          "durlbytes": 0
+        },
+        {
+          "fnval": 16,
+          "requested": 80,
+          "code": 0,
+          "quality": 64,
+          "choices": [
+            112,
+            80,
+            64,
+            32,
+            16
+          ],
+          "video": [
+            {
+              "id": 32,
+              "width": 852,
+              "height": 480,
+              "codec": "avc1.64001F"
+            },
+            {
+              "id": 32,
+              "width": 852,
+              "height": 480,
+              "codec": "hev1.1.6.L120.90"
+            },
+            {
+              "id": 16,
+              "width": 640,
+              "height": 360,
+              "codec": "hev1.1.6.L120.90"
+            },
+            {
+              "id": 16,
+              "width": 640,
+              "height": 360,
+              "codec": "avc1.64001E"
+            }
+          ],
+          "durl": 0,
+          "durlbytes": 0
+        },
+        {
+          "fnval": 0,
+          "requested": 64,
+          "code": 0,
+          "quality": 64,
+          "choices": [
+            64,
+            16
+          ],
+          "video": [],
+          "durl": 1,
+          "durlbytes": 5243537
+        },
+        {
+          "fnval": 0,
+          "requested": 80,
+          "code": 0,
+          "quality": 64,
+          "choices": [
+            64,
+            16
+          ],
+          "video": [],
+          "durl": 1,
+          "durlbytes": 5243537
+        }
+      ]
+    },
+    {
+      "id": "BV1Qq4y1s7TB",
+      "cid": 363328261,
+      "rights": {
+        "bp": 0,
+        "elec": 0,
+        "download": 1,
+        "movie": 0,
+        "pay": 0,
+        "hd5": 0,
+        "no_reprint": 1,
+        "autoplay": 1,
+        "ugc_pay": 0,
+        "is_cooperation": 0,
+        "ugc_pay_preview": 0,
+        "no_background": 0,
+        "clean_mode": 0,
+        "is_stein_gate": 0,
+        "is_360": 0,
+        "no_share": 0,
+        "arc_pay": 0,
+        "free_watch": 0
+      },
+      "part": "佐助招募",
+      "uploader": "猫动文化的宣传员",
+      "play": [
+        {
+          "fnval": 16,
+          "requested": 64,
+          "code": 0,
+          "quality": 64,
+          "choices": [
+            64,
+            32,
+            16
+          ],
+          "video": [
+            {
+              "id": 32,
+              "width": 1094,
+              "height": 480,
+              "codec": "avc1.64001F"
+            },
+            {
+              "id": 32,
+              "width": 1094,
+              "height": 480,
+              "codec": "hev1.1.6.L120.90"
+            },
+            {
+              "id": 16,
+              "width": 820,
+              "height": 360,
+              "codec": "hev1.1.6.L120.90"
+            },
+            {
+              "id": 16,
+              "width": 820,
+              "height": 360,
+              "codec": "avc1.64001E"
+            }
+          ],
+          "durl": 0,
+          "durlbytes": 0
+        },
+        {
+          "fnval": 16,
+          "requested": 80,
+          "code": 0,
+          "quality": 64,
+          "choices": [
+            64,
+            32,
+            16
+          ],
+          "video": [
+            {
+              "id": 32,
+              "width": 1094,
+              "height": 480,
+              "codec": "avc1.64001F"
+            },
+            {
+              "id": 32,
+              "width": 1094,
+              "height": 480,
+              "codec": "hev1.1.6.L120.90"
+            },
+            {
+              "id": 16,
+              "width": 820,
+              "height": 360,
+              "codec": "hev1.1.6.L120.90"
+            },
+            {
+              "id": 16,
+              "width": 820,
+              "height": 360,
+              "codec": "avc1.64001E"
+            }
+          ],
+          "durl": 0,
+          "durlbytes": 0
+        },
+        {
+          "fnval": 0,
+          "requested": 64,
+          "code": 0,
+          "quality": 64,
+          "choices": [
+            64,
+            16
+          ],
+          "video": [],
+          "durl": 1,
+          "durlbytes": 4794526
+        },
+        {
+          "fnval": 0,
+          "requested": 80,
+          "code": 0,
+          "quality": 64,
+          "choices": [
+            64,
+            16
+          ],
+          "video": [],
+          "durl": 1,
+          "durlbytes": 4794526
+        }
+      ]
+    }
+  ],
+  "actualEntryTest": {
+    "time": "2026-11-30T10:41:41.714123+08:00",
+    "localEntry": "../index.html",
+    "browser": "Windows Microsoft Edge 158.0.4370.45",
+    "desktopAutoplay": {
+      "start": {
+        "time": 0.1347,
+        "frames": 4,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "0"
+      },
+      "end": {
+        "time": 1.1392,
+        "frames": 32,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "1"
+      }
+    },
+    "layout": {
+      "heroWidth": 1425,
+      "heroHeight": 624,
+      "pictureWidth": 912,
+      "stageRight": 1425,
+      "heroRight": 1425,
+      "source": "https://www.bilibili.com/video/BV1FT411t71y/?p=1"
+    },
+    "sasuke": {
+      "start": {
+        "time": 0.0088,
+        "frames": 4,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 8.208008,
+        "width": 1460,
+        "height": 640,
+        "source": "media/reel/90097-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90097",
+        "stillVisible": "0"
+      },
+      "end": {
+        "time": 1.0166,
+        "frames": 29,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 8.208008,
+        "width": 1460,
+        "height": 640,
+        "source": "media/reel/90097-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90097",
+        "stillVisible": "1"
+      }
+    },
+    "apertureMasks": 28,
+    "itachi": {
+      "bg": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90543/bg1.jpg?t=1789107919",
+      "fg": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90543/bd1.png?t=1789107919",
+      "foreground": "matrix(0.990716, 0, 0, 0.990716, -4.81597, 1.89776)",
+      "background": "matrix(1.00034, 0, 0, 1.00034, -0.490691, 0)"
+    },
+    "minato": {
+      "bg": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90316/bg1.jpg?t=1793930251",
+      "fg": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90316/bd1.png?t=1793930251"
+    },
+    "rapid": {
+      "shots": 1,
+      "videos": 1,
+      "form": "90312",
+      "selected": "漩涡鸣人「九喇嘛连结」"
+    },
+    "togglePaused": [
+      {
+        "time": 0.9137,
+        "frames": 26,
+        "muted": true,
+        "volume": 0,
+        "paused": true,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "0"
+      },
+      {
+        "time": 0.9137,
+        "frames": 26,
+        "muted": true,
+        "volume": 0,
+        "paused": true,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "0"
+      }
+    ],
+    "toggleRestored": {
+      "start": {
+        "time": 0.9388,
+        "frames": 27,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "0"
+      },
+      "end": {
+        "time": 1.5922,
+        "frames": 43,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "1"
+      }
+    },
+    "dialogPaused": true,
+    "dialogRestored": {
+      "start": {
+        "time": 1.6829,
+        "frames": 45,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "1"
+      },
+      "end": {
+        "time": 2.3385,
+        "frames": 61,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "1"
+      }
+    },
+    "offscreenPaused": true,
+    "scrollRestored": {
+      "start": {
+        "time": 2.5364,
+        "frames": 65,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "1"
+      },
+      "end": {
+        "time": 3.1981,
+        "frames": 81,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "1"
+      }
+    },
+    "errors": [],
+    "reducedOffline": {
+      "time": 0,
+      "frames": 0,
+      "muted": true,
+      "volume": 0,
+      "paused": true,
+      "duration": null,
+      "width": 0,
+      "height": 0,
+      "source": "media/reel/90312-reel.mp4",
+      "noAudioBytes": true,
+      "shot": "90312",
+      "stillVisible": "0"
+    },
+    "offlinePoster": {
+      "width": 1280,
+      "height": 720,
+      "url": "../media/reel/90312-poster.jpg"
+    },
+    "explicitMotionOnReduced": {
+      "start": {
+        "time": 0.0089,
+        "frames": 4,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "0"
+      },
+      "end": {
+        "time": 1.0168,
+        "frames": 29,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 7.416667,
+        "width": 1280,
+        "height": 720,
+        "source": "media/reel/90312-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90312",
+        "stillVisible": "1"
+      }
+    },
+    "offlineSasuke": {
+      "start": {
+        "time": 0.0116,
+        "frames": 4,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 8.208008,
+        "width": 1460,
+        "height": 640,
+        "source": "media/reel/90097-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90097",
+        "stillVisible": "0"
+      },
+      "end": {
+        "time": 0.6737,
+        "frames": 20,
+        "muted": true,
+        "volume": 0,
+        "paused": false,
+        "duration": 8.208008,
+        "width": 1460,
+        "height": 640,
+        "source": "media/reel/90097-reel.mp4",
+        "noAudioBytes": true,
+        "shot": "90097",
+        "stillVisible": "1"
+      }
+    },
+    "mobileScroll": {
+      "y": 156,
+      "id": "90097",
+      "width": 390
+    }
+  },
+  "loopWrap": {
+    "time": 0.329,
+    "duration": 7.416667,
+    "frames": 103,
+    "paused": false,
+    "loop": true
+  },
+  "damagedVideoFallback": {
+    "posterWidth": 1280,
+    "videoOpacity": "0",
+    "error": 4,
+    "reference": "https://www.bilibili.com/video/BV1FT411t71y/?p=1"
+  },
+  "visibilityHandlerTest": {
+    "method": "在隔离的浏览器测试文档中模拟 document.hidden 和 visibilitychange；工具切换标签时未提供系统级 hidden 状态。",
+    "before": {
+      "time": 0.2088,
+      "frames": 4,
+      "paused": true
+    },
+    "during": {
+      "time": 0.2088,
+      "frames": 4,
+      "paused": true
+    },
+    "after": {
+      "time": 0.4966,
+      "frames": 17,
+      "paused": false
+    }
+  }
+}
